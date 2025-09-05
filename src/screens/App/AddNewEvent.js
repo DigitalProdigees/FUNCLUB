@@ -528,7 +528,7 @@ const AddNewEvent = () => {
         {startdate1 && (
           <DateTimePicker
             value={startTimeDate}
-            mode="time"
+            mode="datetime"
             is24Hour={false}
             display="spinner"
             onChange={(event, date) => {
