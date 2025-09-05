@@ -1,0 +1,1076 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E356F31AD99517003FC87E /* funclubTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* funclubTests.m */; };
+		01AF24A9FCAD4120B1F477AF /* hotel.png in Resources */ = {isa = PBXBuildFile; fileRef = 4C3864261CE041B1AFC78830 /* hotel.png */; };
+		038BBD04CC17468194A805D7 /* IBMPlexSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 91EBA5E338B64ABD990D166A /* IBMPlexSans-Light.ttf */; };
+		0A6FA67E1FBB46168B9EA56A /* google_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 1231706DF98648D8BA945DE3 /* google_icon.png */; };
+		0C491AE3935740AD8E87891D /* black.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 63788D6C45934F13BCEB6785 /* black.jpg */; };
+		0C80B921A6F3F58F76C31292 /* libPods-funclub.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-funclub.a */; };
+		0D0E7FF1B717458AA3E42E82 /* clock.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CA42576270545ECAB0B89DE /* clock.png */; };
+		1030B1C3EFD4407C9D22C9B8 /* settings.png in Resources */ = {isa = PBXBuildFile; fileRef = EF11E57C0DD74694B143A99D /* settings.png */; };
+		10D299CDD02B438CB6E9A5DA /* shield_cross_black.png in Resources */ = {isa = PBXBuildFile; fileRef = 5D1236CA9D0B4AD1B5212EAD /* shield_cross_black.png */; };
+		115DEF8D64D8406989C9A11D /* get_started_image.png in Resources */ = {isa = PBXBuildFile; fileRef = 1B0EF97A7ECC4D018D019174 /* get_started_image.png */; };
+		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		14631ABC8BDD402E81D7AA6E /* wallet.png in Resources */ = {isa = PBXBuildFile; fileRef = 33AF57DEF16B43E6AECFB7C8 /* wallet.png */; };
+		19A6AD7A3D4E4ED8BE13C03C /* americanExpress.png in Resources */ = {isa = PBXBuildFile; fileRef = D139E31F5E3842E5A0E8ED58 /* americanExpress.png */; };
+		1B9BEACFFCF44749A2EAA58A /* briefcase.png in Resources */ = {isa = PBXBuildFile; fileRef = 9E732B2C5BF442DBB16100E0 /* briefcase.png */; };
+		1ECCF9ABC72B43BA885CDA8B /* mastercard.png in Resources */ = {isa = PBXBuildFile; fileRef = 1F3BBCEB87E643D982ABCC1C /* mastercard.png */; };
+		20AC06F6B6F1464C9A1E1F1B /* pic4.png in Resources */ = {isa = PBXBuildFile; fileRef = 0C6E42F79EE44FE89B4D4D30 /* pic4.png */; };
+		20D5611B8ACC4C8BB3A4B1EF /* map.png in Resources */ = {isa = PBXBuildFile; fileRef = C64C68D5F583496FB97AD5EC /* map.png */; };
+		24FCB7C2F94B4C8097A64A84 /* add_button.png in Resources */ = {isa = PBXBuildFile; fileRef = 052850842A3A47AD9A1A24D4 /* add_button.png */; };
+		26466F7810C74AF58DB6ABE3 /* notesbw.png in Resources */ = {isa = PBXBuildFile; fileRef = B75272803DD242F68E22D576 /* notesbw.png */; };
+		27E7B9F17EC4468B85E7BC3A /* close.png in Resources */ = {isa = PBXBuildFile; fileRef = F19D633B64B943DC96768A07 /* close.png */; };
+		28DF2E56D0394D24A61830A2 /* pic3.png in Resources */ = {isa = PBXBuildFile; fileRef = 415BAC490F074B579BDAB1AF /* pic3.png */; };
+		29318F26041545C88BB3CF89 /* flightbw.png in Resources */ = {isa = PBXBuildFile; fileRef = 56C2E16AF2E7471F9422B5C1 /* flightbw.png */; };
+		2AB451F45A0F4D4AAF646AB4 /* verify.png in Resources */ = {isa = PBXBuildFile; fileRef = AE1C12FB4609429EA070E89E /* verify.png */; };
+		2B632D4A345244359D54C597 /* logout.png in Resources */ = {isa = PBXBuildFile; fileRef = 2EC98E08F6954D7BBB2F13D7 /* logout.png */; };
+		308DD566659E46039544C4A5 /* pic1.png in Resources */ = {isa = PBXBuildFile; fileRef = EC9AA2D2421549E3BCCF6C3F /* pic1.png */; };
+		3310732604FF4A41B53F9E74 /* stardown.png in Resources */ = {isa = PBXBuildFile; fileRef = 758E0352980D450795BC5A4D /* stardown.png */; };
+		342CB9DD38BB4F77ACDD9EC7 /* home.png in Resources */ = {isa = PBXBuildFile; fileRef = 74A582800D704675B310EB54 /* home.png */; };
+		37B980DB9994440E9949AF4B /* link.png in Resources */ = {isa = PBXBuildFile; fileRef = 5A08EA4E7E114EF292B93498 /* link.png */; };
+		38AE7412022B41A28CB50C8B /* IBMPlexSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F5E9A1DBB045445F94B13B87 /* IBMPlexSans-Medium.ttf */; };
+		392A7EC8CF494891B59FE9C5 /* sun.png in Resources */ = {isa = PBXBuildFile; fileRef = 9ECBCF062C994D82A7CE9452 /* sun.png */; };
+		3A00B058450B4BFC9BF8B3EB /* receipt.png in Resources */ = {isa = PBXBuildFile; fileRef = DFB5972BE378414C9592D775 /* receipt.png */; };
+		40E6940EB3204F3889D5FAC1 /* IBMPlexSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1E15BE6F6ACB42C8A9D79F39 /* IBMPlexSans-SemiBold.ttf */; };
+		43A974D3342044BE81325DB6 /* calendar2.png in Resources */ = {isa = PBXBuildFile; fileRef = A6BEB71A04934D4AA0BD0DCA /* calendar2.png */; };
+		455786E4B7CC42E08C56D186 /* slide1.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A4B53F33AFF4CB7B1DFCC1A /* slide1.png */; };
+		475E82A9F0B846548C7AE7BD /* time_to_travel.png in Resources */ = {isa = PBXBuildFile; fileRef = AF0E64FB01D64457840FBFDD /* time_to_travel.png */; };
+		4965FFD8E9AD4CFCAABC6D8A /* people.png in Resources */ = {isa = PBXBuildFile; fileRef = 2160338E5730463A94E0154E /* people.png */; };
+		4984D3C3C7A849ACADCDBB8A /* message.png in Resources */ = {isa = PBXBuildFile; fileRef = 83BD8F7E617A45E88FDB892B /* message.png */; };
+		4B42795DA5964870B9A45FD4 /* upload.png in Resources */ = {isa = PBXBuildFile; fileRef = 53E258D20DE44FBB9CD17BB3 /* upload.png */; };
+		513458B0436341ABBA2B1AF8 /* flight_location.png in Resources */ = {isa = PBXBuildFile; fileRef = 04DD3E6CD37145909B1B9AE9 /* flight_location.png */; };
+		52F42782D7A742FA8A3EE285 /* compass.png in Resources */ = {isa = PBXBuildFile; fileRef = 7BD5A1B2153A4C3ABA60147B /* compass.png */; };
+		54F959922ECB4307A5779339 /* peopleblue.png in Resources */ = {isa = PBXBuildFile; fileRef = 32E0E6246E624C828985EEFE /* peopleblue.png */; };
+		55C8B1A582484BDD9466CAA5 /* lock.png in Resources */ = {isa = PBXBuildFile; fileRef = 90BEB53D20F349BDAE9C0BDD /* lock.png */; };
+		5ADCFCEEBABA4A94BD8B74F5 /* sunbw.png in Resources */ = {isa = PBXBuildFile; fileRef = 888610AFF0194BE38B3F1644 /* sunbw.png */; };
+		5BFFE315521440C7AC49AC07 /* document_text.png in Resources */ = {isa = PBXBuildFile; fileRef = 615980E756A041DE8F000ABF /* document_text.png */; };
+		5C1F97FA78A14B839507B813 /* conversation.png in Resources */ = {isa = PBXBuildFile; fileRef = FA850BF1AE6046A3BAB2A505 /* conversation.png */; };
+		641DB6CC69564B7AA06F003D /* descbw.png in Resources */ = {isa = PBXBuildFile; fileRef = B6021D3FCDE1437DAE604C15 /* descbw.png */; };
+		659579D8F5884BB293260F70 /* pic2.png in Resources */ = {isa = PBXBuildFile; fileRef = 1297741D308C47029AFB870F /* pic2.png */; };
+		65F677C412E04015A2FBF13B /* apple.png in Resources */ = {isa = PBXBuildFile; fileRef = D8F2537E8F474270B1F1E76B /* apple.png */; };
+		6F77E43A88234CDF91C521B9 /* happyemoji.png in Resources */ = {isa = PBXBuildFile; fileRef = 49A5AD68D44D4A729749A909 /* happyemoji.png */; };
+		706B5ADAD6C6463FBAAC77D4 /* document.png in Resources */ = {isa = PBXBuildFile; fileRef = 29F10EE99C5247D3841643CF /* document.png */; };
+		72059F9875844B84B2929471 /* user_create_trip.png in Resources */ = {isa = PBXBuildFile; fileRef = DDB6366A52964C6B940252BE /* user_create_trip.png */; };
+		7317E2E5A1CD46838CA818A2 /* info.png in Resources */ = {isa = PBXBuildFile; fileRef = 41FA02A0B97B43D9904BC70D /* info.png */; };
+		7699B88040F8A987B510C191 /* libPods-funclub-funclubTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-funclub-funclubTests.a */; };
+		7C4F1523BDA34F05AA03CF71 /* contest.png in Resources */ = {isa = PBXBuildFile; fileRef = E762C07A896541B5AE1E6896 /* contest.png */; };
+		7CC1C024BAC24A77BBC8506C /* briefcasewhite.png in Resources */ = {isa = PBXBuildFile; fileRef = 82D472F0F177489F89F837BD /* briefcasewhite.png */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		879BF2F7C3AE43D9A740860C /* compasswhite.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A30AE5B8B5E4709A7A8B592 /* compasswhite.png */; };
+		89BB727922F6464B9A74DD39 /* star.png in Resources */ = {isa = PBXBuildFile; fileRef = CD36B31F10664F9BB1D2EB73 /* star.png */; };
+		8CDD2048AB304302A738BEF3 /* briefcaseblue.png in Resources */ = {isa = PBXBuildFile; fileRef = D3F2016850CE4FC5AB23F248 /* briefcaseblue.png */; };
+		910D345C784E4032BC9C91AF /* IBMPlexSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0296B4F0BF814E37A04B867A /* IBMPlexSans-Bold.ttf */; };
+		9EE1EE81A4BD43788F914EAA /* notes.png in Resources */ = {isa = PBXBuildFile; fileRef = 5BBE92DAAD3E42E1B0CCE443 /* notes.png */; };
+		A2A62EBDD14046ECB1EE125B /* upload_image.png in Resources */ = {isa = PBXBuildFile; fileRef = 41C72208AAF44123868B9900 /* upload_image.png */; };
+		A2C64C2B23DA4E5CAA2B0890 /* blog1.png in Resources */ = {isa = PBXBuildFile; fileRef = D4DA099E0EE6446289460B70 /* blog1.png */; };
+		AB28541748AB45058BEB1D1E /* userbw.png in Resources */ = {isa = PBXBuildFile; fileRef = 125F788607394A77B9B2E92C /* userbw.png */; };
+		ABA5DE692B1D45B2832E3387 /* shield_tick_blue.png in Resources */ = {isa = PBXBuildFile; fileRef = D90CC074DAC944B788257D03 /* shield_tick_blue.png */; };
+		B525CA5208274550AFF43C89 /* locationmodalpin.png in Resources */ = {isa = PBXBuildFile; fileRef = 7A8959F87E5C4FAFB7854157 /* locationmodalpin.png */; };
+		B89A136DFF1042C993D10F59 /* messagewhite.png in Resources */ = {isa = PBXBuildFile; fileRef = 3C78F3E3861243C382777C0E /* messagewhite.png */; };
+		B8DB15BDFD1B4741BA247956 /* cashbw.png in Resources */ = {isa = PBXBuildFile; fileRef = 46D56D79098A4C4DACBB639D /* cashbw.png */; };
+		BAE794779F414FF6A3B2C497 /* calendarbw.png in Resources */ = {isa = PBXBuildFile; fileRef = 89C3F0C232D7478780CDB1E5 /* calendarbw.png */; };
+		BD6EAF4CA9964D1E92B0A712 /* blog2.png in Resources */ = {isa = PBXBuildFile; fileRef = CDE1DB3B8CA34D7693DF19B4 /* blog2.png */; };
+		BE6A9D241A564F3ABFC2671B /* shield_cross.png in Resources */ = {isa = PBXBuildFile; fileRef = FAC2C19106A5458494E0031A /* shield_cross.png */; };
+		C3ACEAD0FA9744E39A9F4F39 /* peoplewhite.png in Resources */ = {isa = PBXBuildFile; fileRef = 35546513124145A69F0A0D64 /* peoplewhite.png */; };
+		C41536DCD65B4A4985A6B126 /* homewhite.png in Resources */ = {isa = PBXBuildFile; fileRef = FBD028DAB7B74D0C814508F1 /* homewhite.png */; };
+		C53B401D9AA545AFB0D3FD65 /* slide2.png in Resources */ = {isa = PBXBuildFile; fileRef = 9BBFE874CD5344A1B6B94A71 /* slide2.png */; };
+		C8D10877DB8D4183AC3C8932 /* starblue.png in Resources */ = {isa = PBXBuildFile; fileRef = CD848C1DB314431F9DC55D85 /* starblue.png */; };
+		C92E6050B8954A8A9EAA7DCD /* uploadbw.png in Resources */ = {isa = PBXBuildFile; fileRef = 53F614485010494D9410AB10 /* uploadbw.png */; };
+		CD7FB8CBA01043FDAFE1CB8F /* starblack.png in Resources */ = {isa = PBXBuildFile; fileRef = C5B28A9B32914DE88EDD6F5C /* starblack.png */; };
+		CE0D048DF11F4AE885D3B24F /* success.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FED951F4EC74753A20696FB /* success.png */; };
+		CF34715B30C44157B762F703 /* addbw.png in Resources */ = {isa = PBXBuildFile; fileRef = 097464EF73694F83A197B3C5 /* addbw.png */; };
+		D1A58EC497F642ECAF470227 /* restaurant_location.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FABBA1A916D401CB388F4D6 /* restaurant_location.png */; };
+		DB1AC6074E184A01914607B2 /* userwhite.png in Resources */ = {isa = PBXBuildFile; fileRef = 043743614AEC47728BC387DD /* userwhite.png */; };
+		DE4194C5F2FD4221813B94D2 /* IBMPlexSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7B506635413A454AAFD34980 /* IBMPlexSans-Regular.ttf */; };
+		DF2B1B2A94C64A808CFEA3FA /* travelbag.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C2B5A06FA4A43F09654896F /* travelbag.png */; };
+		E0BAC7EFF55E44FCBBDE6D92 /* slide3.png in Resources */ = {isa = PBXBuildFile; fileRef = A04DF2F3363D4FB5861BDFF2 /* slide3.png */; };
+		E0D2B4DDC391403989677F6E /* cash-verified.png in Resources */ = {isa = PBXBuildFile; fileRef = A29BE45C982F45169F772BDA /* cash-verified.png */; };
+		E3BAEABDA2BD40138B0B3D65 /* logo.png in Resources */ = {isa = PBXBuildFile; fileRef = A735BF55452F419CA89846E6 /* logo.png */; };
+		E84C860455974E199588A89D /* authbg.png in Resources */ = {isa = PBXBuildFile; fileRef = 272D42E2F7EF45C898F0E312 /* authbg.png */; };
+		EB3A1711D3AE4737AC60AE9E /* gradientOverlay.png in Resources */ = {isa = PBXBuildFile; fileRef = BFE71ADE0B104A7088C09391 /* gradientOverlay.png */; };
+		EBC50E46E12F46D88DE1A641 /* visa.png in Resources */ = {isa = PBXBuildFile; fileRef = ACD853518F39497283A11849 /* visa.png */; };
+		ED1A225CA2C6464691104975 /* call.png in Resources */ = {isa = PBXBuildFile; fileRef = E065D484596F48D6BC486A51 /* call.png */; };
+		EE2DD59C7B6748EA9DB1EDDA /* facebook.png in Resources */ = {isa = PBXBuildFile; fileRef = 9539A1DA58314C489D6573A0 /* facebook.png */; };
+		F207D6B21DD447489EB1F31B /* Description.png in Resources */ = {isa = PBXBuildFile; fileRef = CB09A1C724D74D78A89F1C0A /* Description.png */; };
+		F3A35681810443988CA73912 /* contestwhite.png in Resources */ = {isa = PBXBuildFile; fileRef = 8B0F8427CB674EF2A12ABA3B /* contestwhite.png */; };
+		F6B6D26A5D9A48DC99D64266 /* car.png in Resources */ = {isa = PBXBuildFile; fileRef = A7D39F5247F64847B0D56D2E /* car.png */; };
+		FABA203421CF4ABAAC2160D6 /* notificationtrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 4DA54CF448A341FEA0543353 /* notificationtrip.png */; };
+		FBEEA8BD84694E35A757A018 /* shield_tick.png in Resources */ = {isa = PBXBuildFile; fileRef = FDD05ECA8AE74EF9BE417BED /* shield_tick.png */; };
+		FC67852983CA47BCBA317BBC /* user.png in Resources */ = {isa = PBXBuildFile; fileRef = 9D73B74615EB4B719E2BACCC /* user.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00E356F41AD99517003FC87E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = funclub;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E356EE1AD99517003FC87E /* funclubTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = funclubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00E356F21AD99517003FC87E /* funclubTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = funclubTests.m; sourceTree = "<group>"; };
+		0296B4F0BF814E37A04B867A /* IBMPlexSans-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "IBMPlexSans-Bold.ttf"; path = "../src/assets/Fonts/IBMPlexSans-Bold.ttf"; sourceTree = "<group>"; };
+		043743614AEC47728BC387DD /* userwhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = userwhite.png; path = ../src/assets/userwhite.png; sourceTree = "<group>"; };
+		04DD3E6CD37145909B1B9AE9 /* flight_location.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = flight_location.png; path = ../src/assets/flight_location.png; sourceTree = "<group>"; };
+		052850842A3A47AD9A1A24D4 /* add_button.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = add_button.png; path = ../src/assets/add_button.png; sourceTree = "<group>"; };
+		097464EF73694F83A197B3C5 /* addbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = addbw.png; path = ../src/assets/addbw.png; sourceTree = "<group>"; };
+		0A4B53F33AFF4CB7B1DFCC1A /* slide1.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = slide1.png; path = ../src/assets/slide1.png; sourceTree = "<group>"; };
+		0C6E42F79EE44FE89B4D4D30 /* pic4.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = pic4.png; path = ../src/assets/pic4.png; sourceTree = "<group>"; };
+		1231706DF98648D8BA945DE3 /* google_icon.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = google_icon.png; path = ../src/assets/google_icon.png; sourceTree = "<group>"; };
+		125F788607394A77B9B2E92C /* userbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = userbw.png; path = ../src/assets/userbw.png; sourceTree = "<group>"; };
+		1297741D308C47029AFB870F /* pic2.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = pic2.png; path = ../src/assets/pic2.png; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* funclub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = funclub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = funclub/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = funclub/AppDelegate.mm; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = funclub/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = funclub/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = funclub/main.m; sourceTree = "<group>"; };
+		19F6CBCC0A4E27FBF8BF4A61 /* libPods-funclub-funclubTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-funclub-funclubTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B0EF97A7ECC4D018D019174 /* get_started_image.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = get_started_image.png; path = ../src/assets/get_started_image.png; sourceTree = "<group>"; };
+		1E15BE6F6ACB42C8A9D79F39 /* IBMPlexSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "IBMPlexSans-SemiBold.ttf"; path = "../src/assets/Fonts/IBMPlexSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		1F3BBCEB87E643D982ABCC1C /* mastercard.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = mastercard.png; path = ../src/assets/mastercard.png; sourceTree = "<group>"; };
+		2160338E5730463A94E0154E /* people.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = people.png; path = ../src/assets/people.png; sourceTree = "<group>"; };
+		272D42E2F7EF45C898F0E312 /* authbg.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = authbg.png; path = ../src/assets/authbg.png; sourceTree = "<group>"; };
+		29F10EE99C5247D3841643CF /* document.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = document.png; path = ../src/assets/document.png; sourceTree = "<group>"; };
+		2EC98E08F6954D7BBB2F13D7 /* logout.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = logout.png; path = ../src/assets/logout.png; sourceTree = "<group>"; };
+		32E0E6246E624C828985EEFE /* peopleblue.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = peopleblue.png; path = ../src/assets/peopleblue.png; sourceTree = "<group>"; };
+		33AF57DEF16B43E6AECFB7C8 /* wallet.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = wallet.png; path = ../src/assets/wallet.png; sourceTree = "<group>"; };
+		35546513124145A69F0A0D64 /* peoplewhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = peoplewhite.png; path = ../src/assets/peoplewhite.png; sourceTree = "<group>"; };
+		3B4392A12AC88292D35C810B /* Pods-funclub.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub.debug.xcconfig"; path = "Target Support Files/Pods-funclub/Pods-funclub.debug.xcconfig"; sourceTree = "<group>"; };
+		3C78F3E3861243C382777C0E /* messagewhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = messagewhite.png; path = ../src/assets/messagewhite.png; sourceTree = "<group>"; };
+		415BAC490F074B579BDAB1AF /* pic3.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = pic3.png; path = ../src/assets/pic3.png; sourceTree = "<group>"; };
+		41C72208AAF44123868B9900 /* upload_image.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = upload_image.png; path = ../src/assets/upload_image.png; sourceTree = "<group>"; };
+		41FA02A0B97B43D9904BC70D /* info.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = info.png; path = ../src/assets/info.png; sourceTree = "<group>"; };
+		46D56D79098A4C4DACBB639D /* cashbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = cashbw.png; path = ../src/assets/cashbw.png; sourceTree = "<group>"; };
+		49A5AD68D44D4A729749A909 /* happyemoji.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = happyemoji.png; path = ../src/assets/happyemoji.png; sourceTree = "<group>"; };
+		4C3864261CE041B1AFC78830 /* hotel.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = hotel.png; path = ../src/assets/hotel.png; sourceTree = "<group>"; };
+		4DA54CF448A341FEA0543353 /* notificationtrip.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = notificationtrip.png; path = ../src/assets/notificationtrip.png; sourceTree = "<group>"; };
+		4FABBA1A916D401CB388F4D6 /* restaurant_location.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = restaurant_location.png; path = ../src/assets/restaurant_location.png; sourceTree = "<group>"; };
+		53E258D20DE44FBB9CD17BB3 /* upload.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = upload.png; path = ../src/assets/upload.png; sourceTree = "<group>"; };
+		53F614485010494D9410AB10 /* uploadbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = uploadbw.png; path = ../src/assets/uploadbw.png; sourceTree = "<group>"; };
+		56C2E16AF2E7471F9422B5C1 /* flightbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = flightbw.png; path = ../src/assets/flightbw.png; sourceTree = "<group>"; };
+		5709B34CF0A7D63546082F79 /* Pods-funclub.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub.release.xcconfig"; path = "Target Support Files/Pods-funclub/Pods-funclub.release.xcconfig"; sourceTree = "<group>"; };
+		5A08EA4E7E114EF292B93498 /* link.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = link.png; path = ../src/assets/link.png; sourceTree = "<group>"; };
+		5B7EB9410499542E8C5724F5 /* Pods-funclub-funclubTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub-funclubTests.debug.xcconfig"; path = "Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests.debug.xcconfig"; sourceTree = "<group>"; };
+		5BBE92DAAD3E42E1B0CCE443 /* notes.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = notes.png; path = ../src/assets/notes.png; sourceTree = "<group>"; };
+		5D1236CA9D0B4AD1B5212EAD /* shield_cross_black.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = shield_cross_black.png; path = ../src/assets/shield_cross_black.png; sourceTree = "<group>"; };
+		5DCACB8F33CDC322A6C60F78 /* libPods-funclub.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-funclub.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		615980E756A041DE8F000ABF /* document_text.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = document_text.png; path = ../src/assets/document_text.png; sourceTree = "<group>"; };
+		63788D6C45934F13BCEB6785 /* black.jpg */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = black.jpg; path = ../src/assets/black.jpg; sourceTree = "<group>"; };
+		74A582800D704675B310EB54 /* home.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = home.png; path = ../src/assets/home.png; sourceTree = "<group>"; };
+		758E0352980D450795BC5A4D /* stardown.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = stardown.png; path = ../src/assets/stardown.png; sourceTree = "<group>"; };
+		7A8959F87E5C4FAFB7854157 /* locationmodalpin.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = locationmodalpin.png; path = ../src/assets/locationmodalpin.png; sourceTree = "<group>"; };
+		7B506635413A454AAFD34980 /* IBMPlexSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "IBMPlexSans-Regular.ttf"; path = "../src/assets/Fonts/IBMPlexSans-Regular.ttf"; sourceTree = "<group>"; };
+		7BD5A1B2153A4C3ABA60147B /* compass.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = compass.png; path = ../src/assets/compass.png; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = funclub/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		82D472F0F177489F89F837BD /* briefcasewhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = briefcasewhite.png; path = ../src/assets/briefcasewhite.png; sourceTree = "<group>"; };
+		83BD8F7E617A45E88FDB892B /* message.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = message.png; path = ../src/assets/message.png; sourceTree = "<group>"; };
+		888610AFF0194BE38B3F1644 /* sunbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = sunbw.png; path = ../src/assets/sunbw.png; sourceTree = "<group>"; };
+		89C3F0C232D7478780CDB1E5 /* calendarbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = calendarbw.png; path = ../src/assets/calendarbw.png; sourceTree = "<group>"; };
+		89C6BE57DB24E9ADA2F236DE /* Pods-funclub-funclubTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub-funclubTests.release.xcconfig"; path = "Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests.release.xcconfig"; sourceTree = "<group>"; };
+		8B0F8427CB674EF2A12ABA3B /* contestwhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = contestwhite.png; path = ../src/assets/contestwhite.png; sourceTree = "<group>"; };
+		8C2B5A06FA4A43F09654896F /* travelbag.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = travelbag.png; path = ../src/assets/travelbag.png; sourceTree = "<group>"; };
+		8FED951F4EC74753A20696FB /* success.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = success.png; path = ../src/assets/success.png; sourceTree = "<group>"; };
+		90BEB53D20F349BDAE9C0BDD /* lock.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = lock.png; path = ../src/assets/lock.png; sourceTree = "<group>"; };
+		91EBA5E338B64ABD990D166A /* IBMPlexSans-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "IBMPlexSans-Light.ttf"; path = "../src/assets/Fonts/IBMPlexSans-Light.ttf"; sourceTree = "<group>"; };
+		9539A1DA58314C489D6573A0 /* facebook.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = facebook.png; path = ../src/assets/facebook.png; sourceTree = "<group>"; };
+		9A30AE5B8B5E4709A7A8B592 /* compasswhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = compasswhite.png; path = ../src/assets/compasswhite.png; sourceTree = "<group>"; };
+		9BBFE874CD5344A1B6B94A71 /* slide2.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = slide2.png; path = ../src/assets/slide2.png; sourceTree = "<group>"; };
+		9CA42576270545ECAB0B89DE /* clock.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = clock.png; path = ../src/assets/clock.png; sourceTree = "<group>"; };
+		9D73B74615EB4B719E2BACCC /* user.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = user.png; path = ../src/assets/user.png; sourceTree = "<group>"; };
+		9E732B2C5BF442DBB16100E0 /* briefcase.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = briefcase.png; path = ../src/assets/briefcase.png; sourceTree = "<group>"; };
+		9ECBCF062C994D82A7CE9452 /* sun.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = sun.png; path = ../src/assets/sun.png; sourceTree = "<group>"; };
+		A04DF2F3363D4FB5861BDFF2 /* slide3.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = slide3.png; path = ../src/assets/slide3.png; sourceTree = "<group>"; };
+		A29BE45C982F45169F772BDA /* cash-verified.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "cash-verified.png"; path = "../src/assets/cash-verified.png"; sourceTree = "<group>"; };
+		A6BEB71A04934D4AA0BD0DCA /* calendar2.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = calendar2.png; path = ../src/assets/calendar2.png; sourceTree = "<group>"; };
+		A735BF55452F419CA89846E6 /* logo.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = logo.png; path = ../src/assets/logo.png; sourceTree = "<group>"; };
+		A7D39F5247F64847B0D56D2E /* car.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = car.png; path = ../src/assets/car.png; sourceTree = "<group>"; };
+		ACD853518F39497283A11849 /* visa.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = visa.png; path = ../src/assets/visa.png; sourceTree = "<group>"; };
+		AE1C12FB4609429EA070E89E /* verify.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = verify.png; path = ../src/assets/verify.png; sourceTree = "<group>"; };
+		AF0E64FB01D64457840FBFDD /* time_to_travel.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = time_to_travel.png; path = ../src/assets/time_to_travel.png; sourceTree = "<group>"; };
+		B6021D3FCDE1437DAE604C15 /* descbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = descbw.png; path = ../src/assets/descbw.png; sourceTree = "<group>"; };
+		B75272803DD242F68E22D576 /* notesbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = notesbw.png; path = ../src/assets/notesbw.png; sourceTree = "<group>"; };
+		BFE71ADE0B104A7088C09391 /* gradientOverlay.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = gradientOverlay.png; path = ../src/assets/gradientOverlay.png; sourceTree = "<group>"; };
+		C1A065762D47A8E6005CE903 /* funclub.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = funclub.entitlements; path = funclub/funclub.entitlements; sourceTree = "<group>"; };
+		C5B28A9B32914DE88EDD6F5C /* starblack.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = starblack.png; path = ../src/assets/starblack.png; sourceTree = "<group>"; };
+		C64C68D5F583496FB97AD5EC /* map.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = map.png; path = ../src/assets/map.png; sourceTree = "<group>"; };
+		CB09A1C724D74D78A89F1C0A /* Description.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Description.png; path = ../src/assets/Description.png; sourceTree = "<group>"; };
+		CD36B31F10664F9BB1D2EB73 /* star.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = star.png; path = ../src/assets/star.png; sourceTree = "<group>"; };
+		CD848C1DB314431F9DC55D85 /* starblue.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = starblue.png; path = ../src/assets/starblue.png; sourceTree = "<group>"; };
+		CDE1DB3B8CA34D7693DF19B4 /* blog2.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = blog2.png; path = ../src/assets/blog2.png; sourceTree = "<group>"; };
+		D139E31F5E3842E5A0E8ED58 /* americanExpress.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = americanExpress.png; path = ../src/assets/americanExpress.png; sourceTree = "<group>"; };
+		D3F2016850CE4FC5AB23F248 /* briefcaseblue.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = briefcaseblue.png; path = ../src/assets/briefcaseblue.png; sourceTree = "<group>"; };
+		D4DA099E0EE6446289460B70 /* blog1.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = blog1.png; path = ../src/assets/blog1.png; sourceTree = "<group>"; };
+		D8F2537E8F474270B1F1E76B /* apple.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = apple.png; path = ../src/assets/apple.png; sourceTree = "<group>"; };
+		D90CC074DAC944B788257D03 /* shield_tick_blue.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = shield_tick_blue.png; path = ../src/assets/shield_tick_blue.png; sourceTree = "<group>"; };
+		DDB6366A52964C6B940252BE /* user_create_trip.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = user_create_trip.png; path = ../src/assets/user_create_trip.png; sourceTree = "<group>"; };
+		DFB5972BE378414C9592D775 /* receipt.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = receipt.png; path = ../src/assets/receipt.png; sourceTree = "<group>"; };
+		E065D484596F48D6BC486A51 /* call.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = call.png; path = ../src/assets/call.png; sourceTree = "<group>"; };
+		E762C07A896541B5AE1E6896 /* contest.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = contest.png; path = ../src/assets/contest.png; sourceTree = "<group>"; };
+		EC9AA2D2421549E3BCCF6C3F /* pic1.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = pic1.png; path = ../src/assets/pic1.png; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		EF11E57C0DD74694B143A99D /* settings.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = settings.png; path = ../src/assets/settings.png; sourceTree = "<group>"; };
+		F19D633B64B943DC96768A07 /* close.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = close.png; path = ../src/assets/close.png; sourceTree = "<group>"; };
+		F5E9A1DBB045445F94B13B87 /* IBMPlexSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "IBMPlexSans-Medium.ttf"; path = "../src/assets/Fonts/IBMPlexSans-Medium.ttf"; sourceTree = "<group>"; };
+		FA850BF1AE6046A3BAB2A505 /* conversation.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = conversation.png; path = ../src/assets/conversation.png; sourceTree = "<group>"; };
+		FAC2C19106A5458494E0031A /* shield_cross.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = shield_cross.png; path = ../src/assets/shield_cross.png; sourceTree = "<group>"; };
+		FBD028DAB7B74D0C814508F1 /* homewhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = homewhite.png; path = ../src/assets/homewhite.png; sourceTree = "<group>"; };
+		FDD05ECA8AE74EF9BE417BED /* shield_tick.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = shield_tick.png; path = ../src/assets/shield_tick.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E356EB1AD99517003FC87E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7699B88040F8A987B510C191 /* libPods-funclub-funclubTests.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C80B921A6F3F58F76C31292 /* libPods-funclub.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E356EF1AD99517003FC87E /* funclubTests */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F21AD99517003FC87E /* funclubTests.m */,
+				00E356F01AD99517003FC87E /* Supporting Files */,
+			);
+			path = funclubTests;
+			sourceTree = "<group>";
+		};
+		00E356F01AD99517003FC87E /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F11AD99517003FC87E /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		042313DB1A5844C7B84D14EB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CB09A1C724D74D78A89F1C0A /* Description.png */,
+				052850842A3A47AD9A1A24D4 /* add_button.png */,
+				097464EF73694F83A197B3C5 /* addbw.png */,
+				D139E31F5E3842E5A0E8ED58 /* americanExpress.png */,
+				D4DA099E0EE6446289460B70 /* blog1.png */,
+				CDE1DB3B8CA34D7693DF19B4 /* blog2.png */,
+				D3F2016850CE4FC5AB23F248 /* briefcaseblue.png */,
+				A6BEB71A04934D4AA0BD0DCA /* calendar2.png */,
+				89C3F0C232D7478780CDB1E5 /* calendarbw.png */,
+				E065D484596F48D6BC486A51 /* call.png */,
+				A7D39F5247F64847B0D56D2E /* car.png */,
+				A29BE45C982F45169F772BDA /* cash-verified.png */,
+				46D56D79098A4C4DACBB639D /* cashbw.png */,
+				F19D633B64B943DC96768A07 /* close.png */,
+				7BD5A1B2153A4C3ABA60147B /* compass.png */,
+				9A30AE5B8B5E4709A7A8B592 /* compasswhite.png */,
+				FA850BF1AE6046A3BAB2A505 /* conversation.png */,
+				B6021D3FCDE1437DAE604C15 /* descbw.png */,
+				615980E756A041DE8F000ABF /* document_text.png */,
+				9539A1DA58314C489D6573A0 /* facebook.png */,
+				04DD3E6CD37145909B1B9AE9 /* flight_location.png */,
+				56C2E16AF2E7471F9422B5C1 /* flightbw.png */,
+				BFE71ADE0B104A7088C09391 /* gradientOverlay.png */,
+				49A5AD68D44D4A729749A909 /* happyemoji.png */,
+				4C3864261CE041B1AFC78830 /* hotel.png */,
+				7A8959F87E5C4FAFB7854157 /* locationmodalpin.png */,
+				90BEB53D20F349BDAE9C0BDD /* lock.png */,
+				2EC98E08F6954D7BBB2F13D7 /* logout.png */,
+				1F3BBCEB87E643D982ABCC1C /* mastercard.png */,
+				83BD8F7E617A45E88FDB892B /* message.png */,
+				3C78F3E3861243C382777C0E /* messagewhite.png */,
+				5BBE92DAAD3E42E1B0CCE443 /* notes.png */,
+				B75272803DD242F68E22D576 /* notesbw.png */,
+				4DA54CF448A341FEA0543353 /* notificationtrip.png */,
+				32E0E6246E624C828985EEFE /* peopleblue.png */,
+				35546513124145A69F0A0D64 /* peoplewhite.png */,
+				EC9AA2D2421549E3BCCF6C3F /* pic1.png */,
+				1297741D308C47029AFB870F /* pic2.png */,
+				415BAC490F074B579BDAB1AF /* pic3.png */,
+				0C6E42F79EE44FE89B4D4D30 /* pic4.png */,
+				DFB5972BE378414C9592D775 /* receipt.png */,
+				4FABBA1A916D401CB388F4D6 /* restaurant_location.png */,
+				EF11E57C0DD74694B143A99D /* settings.png */,
+				5D1236CA9D0B4AD1B5212EAD /* shield_cross_black.png */,
+				FAC2C19106A5458494E0031A /* shield_cross.png */,
+				D90CC074DAC944B788257D03 /* shield_tick_blue.png */,
+				FDD05ECA8AE74EF9BE417BED /* shield_tick.png */,
+				CD36B31F10664F9BB1D2EB73 /* star.png */,
+				C5B28A9B32914DE88EDD6F5C /* starblack.png */,
+				CD848C1DB314431F9DC55D85 /* starblue.png */,
+				758E0352980D450795BC5A4D /* stardown.png */,
+				9ECBCF062C994D82A7CE9452 /* sun.png */,
+				888610AFF0194BE38B3F1644 /* sunbw.png */,
+				AF0E64FB01D64457840FBFDD /* time_to_travel.png */,
+				8C2B5A06FA4A43F09654896F /* travelbag.png */,
+				41C72208AAF44123868B9900 /* upload_image.png */,
+				53E258D20DE44FBB9CD17BB3 /* upload.png */,
+				53F614485010494D9410AB10 /* uploadbw.png */,
+				DDB6366A52964C6B940252BE /* user_create_trip.png */,
+				125F788607394A77B9B2E92C /* userbw.png */,
+				AE1C12FB4609429EA070E89E /* verify.png */,
+				ACD853518F39497283A11849 /* visa.png */,
+				33AF57DEF16B43E6AECFB7C8 /* wallet.png */,
+				0296B4F0BF814E37A04B867A /* IBMPlexSans-Bold.ttf */,
+				91EBA5E338B64ABD990D166A /* IBMPlexSans-Light.ttf */,
+				F5E9A1DBB045445F94B13B87 /* IBMPlexSans-Medium.ttf */,
+				7B506635413A454AAFD34980 /* IBMPlexSans-Regular.ttf */,
+				1E15BE6F6ACB42C8A9D79F39 /* IBMPlexSans-SemiBold.ttf */,
+				272D42E2F7EF45C898F0E312 /* authbg.png */,
+				9CA42576270545ECAB0B89DE /* clock.png */,
+				29F10EE99C5247D3841643CF /* document.png */,
+				41FA02A0B97B43D9904BC70D /* info.png */,
+				2160338E5730463A94E0154E /* people.png */,
+				D8F2537E8F474270B1F1E76B /* apple.png */,
+				63788D6C45934F13BCEB6785 /* black.jpg */,
+				9E732B2C5BF442DBB16100E0 /* briefcase.png */,
+				82D472F0F177489F89F837BD /* briefcasewhite.png */,
+				E762C07A896541B5AE1E6896 /* contest.png */,
+				8B0F8427CB674EF2A12ABA3B /* contestwhite.png */,
+				1231706DF98648D8BA945DE3 /* google_icon.png */,
+				74A582800D704675B310EB54 /* home.png */,
+				FBD028DAB7B74D0C814508F1 /* homewhite.png */,
+				5A08EA4E7E114EF292B93498 /* link.png */,
+				A735BF55452F419CA89846E6 /* logo.png */,
+				C64C68D5F583496FB97AD5EC /* map.png */,
+				0A4B53F33AFF4CB7B1DFCC1A /* slide1.png */,
+				9BBFE874CD5344A1B6B94A71 /* slide2.png */,
+				A04DF2F3363D4FB5861BDFF2 /* slide3.png */,
+				8FED951F4EC74753A20696FB /* success.png */,
+				9D73B74615EB4B719E2BACCC /* user.png */,
+				043743614AEC47728BC387DD /* userwhite.png */,
+				1B0EF97A7ECC4D018D019174 /* get_started_image.png */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* funclub */ = {
+			isa = PBXGroup;
+			children = (
+				C1A065762D47A8E6005CE903 /* funclub.entitlements */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.mm */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+			);
+			name = funclub;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				5DCACB8F33CDC322A6C60F78 /* libPods-funclub.a */,
+				19F6CBCC0A4E27FBF8BF4A61 /* libPods-funclub-funclubTests.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				13B07FAE1A68108700A75B9A /* funclub */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				00E356EF1AD99517003FC87E /* funclubTests */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				042313DB1A5844C7B84D14EB /* Resources */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* funclub.app */,
+				00E356EE1AD99517003FC87E /* funclubTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3B4392A12AC88292D35C810B /* Pods-funclub.debug.xcconfig */,
+				5709B34CF0A7D63546082F79 /* Pods-funclub.release.xcconfig */,
+				5B7EB9410499542E8C5724F5 /* Pods-funclub-funclubTests.debug.xcconfig */,
+				89C6BE57DB24E9ADA2F236DE /* Pods-funclub-funclubTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E356ED1AD99517003FC87E /* funclubTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "funclubTests" */;
+			buildPhases = (
+				A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */,
+				00E356EA1AD99517003FC87E /* Sources */,
+				00E356EB1AD99517003FC87E /* Frameworks */,
+				00E356EC1AD99517003FC87E /* Resources */,
+				C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */,
+				F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00E356F51AD99517003FC87E /* PBXTargetDependency */,
+			);
+			name = funclubTests;
+			productName = funclubTests;
+			productReference = 00E356EE1AD99517003FC87E /* funclubTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		13B07F861A680F5B00A75B9A /* funclub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "funclub" */;
+			buildPhases = (
+				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
+				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = funclub;
+			productName = funclub;
+			productReference = 13B07F961A680F5B00A75B9A /* funclub.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					00E356ED1AD99517003FC87E = {
+						CreatedOnToolsVersion = 6.2;
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1120;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "funclub" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* funclub */,
+				00E356ED1AD99517003FC87E /* funclubTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00E356EC1AD99517003FC87E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				F207D6B21DD447489EB1F31B /* Description.png in Resources */,
+				24FCB7C2F94B4C8097A64A84 /* add_button.png in Resources */,
+				CF34715B30C44157B762F703 /* addbw.png in Resources */,
+				19A6AD7A3D4E4ED8BE13C03C /* americanExpress.png in Resources */,
+				A2C64C2B23DA4E5CAA2B0890 /* blog1.png in Resources */,
+				BD6EAF4CA9964D1E92B0A712 /* blog2.png in Resources */,
+				8CDD2048AB304302A738BEF3 /* briefcaseblue.png in Resources */,
+				43A974D3342044BE81325DB6 /* calendar2.png in Resources */,
+				BAE794779F414FF6A3B2C497 /* calendarbw.png in Resources */,
+				ED1A225CA2C6464691104975 /* call.png in Resources */,
+				F6B6D26A5D9A48DC99D64266 /* car.png in Resources */,
+				E0D2B4DDC391403989677F6E /* cash-verified.png in Resources */,
+				B8DB15BDFD1B4741BA247956 /* cashbw.png in Resources */,
+				27E7B9F17EC4468B85E7BC3A /* close.png in Resources */,
+				52F42782D7A742FA8A3EE285 /* compass.png in Resources */,
+				879BF2F7C3AE43D9A740860C /* compasswhite.png in Resources */,
+				5C1F97FA78A14B839507B813 /* conversation.png in Resources */,
+				641DB6CC69564B7AA06F003D /* descbw.png in Resources */,
+				5BFFE315521440C7AC49AC07 /* document_text.png in Resources */,
+				EE2DD59C7B6748EA9DB1EDDA /* facebook.png in Resources */,
+				513458B0436341ABBA2B1AF8 /* flight_location.png in Resources */,
+				29318F26041545C88BB3CF89 /* flightbw.png in Resources */,
+				EB3A1711D3AE4737AC60AE9E /* gradientOverlay.png in Resources */,
+				6F77E43A88234CDF91C521B9 /* happyemoji.png in Resources */,
+				01AF24A9FCAD4120B1F477AF /* hotel.png in Resources */,
+				B525CA5208274550AFF43C89 /* locationmodalpin.png in Resources */,
+				55C8B1A582484BDD9466CAA5 /* lock.png in Resources */,
+				2B632D4A345244359D54C597 /* logout.png in Resources */,
+				1ECCF9ABC72B43BA885CDA8B /* mastercard.png in Resources */,
+				4984D3C3C7A849ACADCDBB8A /* message.png in Resources */,
+				B89A136DFF1042C993D10F59 /* messagewhite.png in Resources */,
+				9EE1EE81A4BD43788F914EAA /* notes.png in Resources */,
+				26466F7810C74AF58DB6ABE3 /* notesbw.png in Resources */,
+				FABA203421CF4ABAAC2160D6 /* notificationtrip.png in Resources */,
+				54F959922ECB4307A5779339 /* peopleblue.png in Resources */,
+				C3ACEAD0FA9744E39A9F4F39 /* peoplewhite.png in Resources */,
+				308DD566659E46039544C4A5 /* pic1.png in Resources */,
+				659579D8F5884BB293260F70 /* pic2.png in Resources */,
+				28DF2E56D0394D24A61830A2 /* pic3.png in Resources */,
+				20AC06F6B6F1464C9A1E1F1B /* pic4.png in Resources */,
+				3A00B058450B4BFC9BF8B3EB /* receipt.png in Resources */,
+				D1A58EC497F642ECAF470227 /* restaurant_location.png in Resources */,
+				1030B1C3EFD4407C9D22C9B8 /* settings.png in Resources */,
+				10D299CDD02B438CB6E9A5DA /* shield_cross_black.png in Resources */,
+				BE6A9D241A564F3ABFC2671B /* shield_cross.png in Resources */,
+				ABA5DE692B1D45B2832E3387 /* shield_tick_blue.png in Resources */,
+				FBEEA8BD84694E35A757A018 /* shield_tick.png in Resources */,
+				89BB727922F6464B9A74DD39 /* star.png in Resources */,
+				CD7FB8CBA01043FDAFE1CB8F /* starblack.png in Resources */,
+				C8D10877DB8D4183AC3C8932 /* starblue.png in Resources */,
+				3310732604FF4A41B53F9E74 /* stardown.png in Resources */,
+				392A7EC8CF494891B59FE9C5 /* sun.png in Resources */,
+				5ADCFCEEBABA4A94BD8B74F5 /* sunbw.png in Resources */,
+				475E82A9F0B846548C7AE7BD /* time_to_travel.png in Resources */,
+				DF2B1B2A94C64A808CFEA3FA /* travelbag.png in Resources */,
+				A2A62EBDD14046ECB1EE125B /* upload_image.png in Resources */,
+				4B42795DA5964870B9A45FD4 /* upload.png in Resources */,
+				C92E6050B8954A8A9EAA7DCD /* uploadbw.png in Resources */,
+				72059F9875844B84B2929471 /* user_create_trip.png in Resources */,
+				AB28541748AB45058BEB1D1E /* userbw.png in Resources */,
+				2AB451F45A0F4D4AAF646AB4 /* verify.png in Resources */,
+				EBC50E46E12F46D88DE1A641 /* visa.png in Resources */,
+				14631ABC8BDD402E81D7AA6E /* wallet.png in Resources */,
+				910D345C784E4032BC9C91AF /* IBMPlexSans-Bold.ttf in Resources */,
+				038BBD04CC17468194A805D7 /* IBMPlexSans-Light.ttf in Resources */,
+				38AE7412022B41A28CB50C8B /* IBMPlexSans-Medium.ttf in Resources */,
+				DE4194C5F2FD4221813B94D2 /* IBMPlexSans-Regular.ttf in Resources */,
+				40E6940EB3204F3889D5FAC1 /* IBMPlexSans-SemiBold.ttf in Resources */,
+				E84C860455974E199588A89D /* authbg.png in Resources */,
+				0D0E7FF1B717458AA3E42E82 /* clock.png in Resources */,
+				706B5ADAD6C6463FBAAC77D4 /* document.png in Resources */,
+				7317E2E5A1CD46838CA818A2 /* info.png in Resources */,
+				4965FFD8E9AD4CFCAABC6D8A /* people.png in Resources */,
+				65F677C412E04015A2FBF13B /* apple.png in Resources */,
+				0C491AE3935740AD8E87891D /* black.jpg in Resources */,
+				1B9BEACFFCF44749A2EAA58A /* briefcase.png in Resources */,
+				7CC1C024BAC24A77BBC8506C /* briefcasewhite.png in Resources */,
+				7C4F1523BDA34F05AA03CF71 /* contest.png in Resources */,
+				F3A35681810443988CA73912 /* contestwhite.png in Resources */,
+				0A6FA67E1FBB46168B9EA56A /* google_icon.png in Resources */,
+				342CB9DD38BB4F77ACDD9EC7 /* home.png in Resources */,
+				C41536DCD65B4A4985A6B126 /* homewhite.png in Resources */,
+				37B980DB9994440E9949AF4B /* link.png in Resources */,
+				E3BAEABDA2BD40138B0B3D65 /* logo.png in Resources */,
+				20D5611B8ACC4C8BB3A4B1EF /* map.png in Resources */,
+				455786E4B7CC42E08C56D186 /* slide1.png in Resources */,
+				C53B401D9AA545AFB0D3FD65 /* slide2.png in Resources */,
+				E0BAC7EFF55E44FCBBDE6D92 /* slide3.png in Resources */,
+				CE0D048DF11F4AE885D3B24F /* success.png in Resources */,
+				FC67852983CA47BCBA317BBC /* user.png in Resources */,
+				DB1AC6074E184A01914607B2 /* userwhite.png in Resources */,
+				115DEF8D64D8406989C9A11D /* get_started_image.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-funclub-funclubTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-funclub-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E356EA1AD99517003FC87E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E356F31AD99517003FC87E /* funclubTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00E356F51AD99517003FC87E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 13B07F861A680F5B00A75B9A /* funclub */;
+			targetProxy = 00E356F41AD99517003FC87E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00E356F61AD99517003FC87E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5B7EB9410499542E8C5724F5 /* Pods-funclub-funclubTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = funclubTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/funclub.app/funclub";
+			};
+			name = Debug;
+		};
+		00E356F71AD99517003FC87E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 89C6BE57DB24E9ADA2F236DE /* Pods-funclub-funclubTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COPY_PHASE_STRIP = NO;
+				INFOPLIST_FILE = funclubTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/funclub.app/funclub";
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-funclub.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = funclub/funclub.entitlements;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = LLQASB94S3;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = funclub/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.dinahapps.funclub;
+				PRODUCT_NAME = funclub;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-funclub.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = funclub/funclub.entitlements;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = LLQASB94S3;
+				INFOPLIST_FILE = funclub/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.dinahapps.funclub;
+				PRODUCT_NAME = funclub;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "funclubTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E356F61AD99517003FC87E /* Debug */,
+				00E356F71AD99517003FC87E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "funclub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "funclub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

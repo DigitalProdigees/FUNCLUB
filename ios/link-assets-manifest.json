@@ -1,0 +1,373 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/Description.png",
+      "sha1": "f09a25ca6e3f1b254a388ee8dd048ce996f2e97d"
+    },
+    {
+      "path": "src/assets/Fonts/IBMPlexSans-Bold.ttf",
+      "sha1": "6c829b9e0904df3399e7ac03ee1bb1f72c2d5e52"
+    },
+    {
+      "path": "src/assets/Fonts/IBMPlexSans-Light.ttf",
+      "sha1": "371d18ef3fa2148a1c0b40834a9228eaa7bb2e31"
+    },
+    {
+      "path": "src/assets/Fonts/IBMPlexSans-Medium.ttf",
+      "sha1": "754f3b3406638d2b8da0e71dd4449557add0eccf"
+    },
+    {
+      "path": "src/assets/Fonts/IBMPlexSans-Regular.ttf",
+      "sha1": "8e18e19c963fd6b0895620010d1a4adbc2d2caf7"
+    },
+    {
+      "path": "src/assets/Fonts/IBMPlexSans-SemiBold.ttf",
+      "sha1": "45bed8ec82912658ca349d6332084a12266fcc7a"
+    },
+    {
+      "path": "src/assets/add_button.png",
+      "sha1": "1ae4692e86a17a259d2377d8568611a84abd445b"
+    },
+    {
+      "path": "src/assets/addbw.png",
+      "sha1": "179308d845c9c026661bee81e4f01c1fe9bbd695"
+    },
+    {
+      "path": "src/assets/americanExpress.png",
+      "sha1": "7b8e21cfd044b7d001e4ba1858fbc1fc5cef4f44"
+    },
+    {
+      "path": "src/assets/apple.png",
+      "sha1": "8820ed2a38a5a123352773a68c1953cc8eb0c75b"
+    },
+    {
+      "path": "src/assets/authbg.png",
+      "sha1": "4895a30fabfca36bfb625d9a29e2157ed7fe4e9a"
+    },
+    {
+      "path": "src/assets/black.jpg",
+      "sha1": "4ee2786619c6b3758ffdf3dd860bb60f84facf2a"
+    },
+    {
+      "path": "src/assets/blog1.png",
+      "sha1": "3485533c0582b061c72179293cf530a3404394d8"
+    },
+    {
+      "path": "src/assets/blog2.png",
+      "sha1": "f0f457e26c480ca18ed73b877a6c7389216815ff"
+    },
+    {
+      "path": "src/assets/briefcase.png",
+      "sha1": "63939c5060e0699562e296e1efca26d0a626a7a6"
+    },
+    {
+      "path": "src/assets/briefcaseblue.png",
+      "sha1": "f4addd7807d2d71c3e688cc0b80e1f82f1ccaa86"
+    },
+    {
+      "path": "src/assets/briefcasewhite.png",
+      "sha1": "4bd6adf32d369f6010e8d81bdf8fd32bb00d782b"
+    },
+    {
+      "path": "src/assets/calendar2.png",
+      "sha1": "abcd85d53afe771336307f260735a77e08d3d0b7"
+    },
+    {
+      "path": "src/assets/calendarbw.png",
+      "sha1": "37b2f19b0753696302e2f32419fdf4ea6a6051da"
+    },
+    {
+      "path": "src/assets/call.png",
+      "sha1": "da24009e0aaf923013deb786b0f5b075543a8eec"
+    },
+    {
+      "path": "src/assets/car.png",
+      "sha1": "c91c4704654e3a7fb9aca7c19bb294f45ed72551"
+    },
+    {
+      "path": "src/assets/cash-verified.png",
+      "sha1": "90e61479a978ac6ee83453a7ff26d0fba6e6fe28"
+    },
+    {
+      "path": "src/assets/cashbw.png",
+      "sha1": "49379d2d2f76db5bcb90fba1d343c74b1ca02f8f"
+    },
+    {
+      "path": "src/assets/clock.png",
+      "sha1": "4429bc8a7ecba91ae75274b3578ae33b0b852197"
+    },
+    {
+      "path": "src/assets/close.png",
+      "sha1": "2f90e94739672149ff131f37da97a0d77acf34fa"
+    },
+    {
+      "path": "src/assets/compass.png",
+      "sha1": "629912b686932b52cff15c5676c7a16cabfe67fe"
+    },
+    {
+      "path": "src/assets/compasswhite.png",
+      "sha1": "fb96cf4eca70d1bc34d07bc74d907a952ba85cd9"
+    },
+    {
+      "path": "src/assets/contest.png",
+      "sha1": "e8285fdf1ec51ebd7189d2de15fc5a8bc9ae3bcf"
+    },
+    {
+      "path": "src/assets/contestwhite.png",
+      "sha1": "35e27f197796bb914614f65dbd0295f8e7bd1cb1"
+    },
+    {
+      "path": "src/assets/conversation.png",
+      "sha1": "55f52728eacba80bbf5ca9157c031f923db0d3f3"
+    },
+    {
+      "path": "src/assets/descbw.png",
+      "sha1": "aa0edf8150f352a5e3225c9912f8602c7efb066c"
+    },
+    {
+      "path": "src/assets/document.png",
+      "sha1": "53bf9cb01ee56a6051e5001d2cca2ee0839054f8"
+    },
+    {
+      "path": "src/assets/document_text.png",
+      "sha1": "150d69c8e5f5758d795c4cac866988ae2ddf5cb0"
+    },
+    {
+      "path": "src/assets/facebook.png",
+      "sha1": "36605805c5f69e7d4b414f594df8cfcf94294ddf"
+    },
+    {
+      "path": "src/assets/flight_location.png",
+      "sha1": "5939fdf759b70657b02f66377b6d18443cf984ac"
+    },
+    {
+      "path": "src/assets/flightbw.png",
+      "sha1": "61712a85d9bc669fa76f86aa446eac64b9c81d5a"
+    },
+    {
+      "path": "src/assets/get_started_image.png",
+      "sha1": "a3bc33a6b7672a467f2da88d71d3e62033624051"
+    },
+    {
+      "path": "src/assets/google_icon.png",
+      "sha1": "3dfc119ddf13cdc76326730477aedc815b36d56f"
+    },
+    {
+      "path": "src/assets/gradientOverlay.png",
+      "sha1": "6f609a2d8a6833f38ba36a445150ea5ff6e9c8e9"
+    },
+    {
+      "path": "src/assets/happyemoji.png",
+      "sha1": "1352770987bfda2052321acaa6b1504702caefce"
+    },
+    {
+      "path": "src/assets/home.png",
+      "sha1": "108489bfa42ab65253d39954dd7b3e148786c320"
+    },
+    {
+      "path": "src/assets/homewhite.png",
+      "sha1": "d57c27dc6d5cdb8819b8547d77a35d2c01b20a18"
+    },
+    {
+      "path": "src/assets/hotel.png",
+      "sha1": "5d1dd0273fa51701fb839f586ddf62f2ba7a6e25"
+    },
+    {
+      "path": "src/assets/info.png",
+      "sha1": "f98b912339633be196126718807bbaa74156c4ff"
+    },
+    {
+      "path": "src/assets/link.png",
+      "sha1": "262cdd2ad5ed6d5065596cb18c6587e436bb5995"
+    },
+    {
+      "path": "src/assets/locationmodalpin.png",
+      "sha1": "75438dcceffd000fca4e2ca4a27215cfb652938b"
+    },
+    {
+      "path": "src/assets/lock.png",
+      "sha1": "58ccbb245643e45efde8b811fd343159ad287240"
+    },
+    {
+      "path": "src/assets/logo.png",
+      "sha1": "993a9ed7508a1b1b5ca232af6016d0b9c4056d61"
+    },
+    {
+      "path": "src/assets/logout.png",
+      "sha1": "c01f3b1392787957c9e198edbbdf6d647a35a4fa"
+    },
+    {
+      "path": "src/assets/map.png",
+      "sha1": "8af940ae8fb3d588f67d6284935f5bdb00a8bdcd"
+    },
+    {
+      "path": "src/assets/mastercard.png",
+      "sha1": "ea2b5cd6705de2d313a95746f062b3fd70c02b42"
+    },
+    {
+      "path": "src/assets/message.png",
+      "sha1": "ea58e3fc8f2c5349689121bc5540ea12a404a6d0"
+    },
+    {
+      "path": "src/assets/messagewhite.png",
+      "sha1": "187567cb354fc49d645f13a7542b25452b56b824"
+    },
+    {
+      "path": "src/assets/notes.png",
+      "sha1": "0fe6a461385a45bc907863d24930c9b301b50d2b"
+    },
+    {
+      "path": "src/assets/notesbw.png",
+      "sha1": "559714a6cf5e1a8ab4c272e3e64905fb8a7a7635"
+    },
+    {
+      "path": "src/assets/notificationtrip.png",
+      "sha1": "4d5ea97de04aa054d93b30a6894ebc89990657b7"
+    },
+    {
+      "path": "src/assets/people.png",
+      "sha1": "9f1eadeffde8ae2b31af1375d812ed36cfcae670"
+    },
+    {
+      "path": "src/assets/peopleblue.png",
+      "sha1": "00734fd8ef4da75c7b3027616e67826daed09317"
+    },
+    {
+      "path": "src/assets/peoplewhite.png",
+      "sha1": "d90536b3b692f59dc2820d2fa562ec84d9a64bcf"
+    },
+    {
+      "path": "src/assets/pic1.png",
+      "sha1": "3e1d456e53ea7f50ff21483ab281224874473c84"
+    },
+    {
+      "path": "src/assets/pic2.png",
+      "sha1": "d3c0d31c338ffa7c5e2fb17eefd2dca5553a5d3c"
+    },
+    {
+      "path": "src/assets/pic3.png",
+      "sha1": "dc4413ef61ff8739251626530c8a818f49ddc283"
+    },
+    {
+      "path": "src/assets/pic4.png",
+      "sha1": "1e091292702a7e251b1714f3184133dc73c68d8e"
+    },
+    {
+      "path": "src/assets/receipt.png",
+      "sha1": "e5488be4afc9aa1cc4587dc4af9e7ad4863a792c"
+    },
+    {
+      "path": "src/assets/restaurant_location.png",
+      "sha1": "42ce9e59cde8e8107852f66340ef2672841e9fe4"
+    },
+    {
+      "path": "src/assets/settings.png",
+      "sha1": "041e147cdf986517dd439a638c6e09cfa9a1f4a4"
+    },
+    {
+      "path": "src/assets/shield_cross.png",
+      "sha1": "94316828dc66f460e3f851e3fc04a8c2da4b436d"
+    },
+    {
+      "path": "src/assets/shield_cross_black.png",
+      "sha1": "20a8e4a7420f037030a9096be6254a6c5c5f0da9"
+    },
+    {
+      "path": "src/assets/shield_tick.png",
+      "sha1": "5ee2ad5b501226bdd0c8906f5530c1c6cfe18f5b"
+    },
+    {
+      "path": "src/assets/shield_tick_blue.png",
+      "sha1": "dcfeded1f37087b9aba878c75d2db044a63c2887"
+    },
+    {
+      "path": "src/assets/slide1.png",
+      "sha1": "755f430a40d2661a774763a738932c42ea1e2026"
+    },
+    {
+      "path": "src/assets/slide2.png",
+      "sha1": "476128e0aa804c251ff9bb99c23f8843fdcf92de"
+    },
+    {
+      "path": "src/assets/slide3.png",
+      "sha1": "7251f6f35ac52803a009771af4d931142a7346d1"
+    },
+    {
+      "path": "src/assets/star.png",
+      "sha1": "c6886a6058d48c872dded5381af4ea270df8dacf"
+    },
+    {
+      "path": "src/assets/starblack.png",
+      "sha1": "e56555a45339c4b2296cb25b958afe5c20d28a38"
+    },
+    {
+      "path": "src/assets/starblue.png",
+      "sha1": "297649bcf64c26e21155f1d2ca694f7b3339c29e"
+    },
+    {
+      "path": "src/assets/stardown.png",
+      "sha1": "5e29e228361ef1785e971d613c36b8b54c5f9a26"
+    },
+    {
+      "path": "src/assets/success.png",
+      "sha1": "f1291a80f8d0f068baf4d3494360e9ef2bddde03"
+    },
+    {
+      "path": "src/assets/sun.png",
+      "sha1": "df5eadf498ad2c4ec5ff0d5a2c594b9ecacddfa6"
+    },
+    {
+      "path": "src/assets/sunbw.png",
+      "sha1": "c6b577b14e0af5dbd4ebbb2c30a7100e4d97b2db"
+    },
+    {
+      "path": "src/assets/time_to_travel.png",
+      "sha1": "2e29918eb652bcee4d06640b6ac2866a4393cb69"
+    },
+    {
+      "path": "src/assets/travelbag.png",
+      "sha1": "45e8a99d037e8bcf2505b9f4987cf21e4622d2bc"
+    },
+    {
+      "path": "src/assets/upload.png",
+      "sha1": "818142f200dc56f381c33502ec5fb046a6ae653e"
+    },
+    {
+      "path": "src/assets/upload_image.png",
+      "sha1": "cd073ee3bbbb0eb9c8b053b65b2048ea439a2df3"
+    },
+    {
+      "path": "src/assets/uploadbw.png",
+      "sha1": "3ca9f647c7e692b787f7a36f5b908e7f0f4d6900"
+    },
+    {
+      "path": "src/assets/user.png",
+      "sha1": "c843fedbdb356bb15c3d42a9431b4a73f76da548"
+    },
+    {
+      "path": "src/assets/user_create_trip.png",
+      "sha1": "3c2d48188b9987ba5fd01c900a56696ab2950b99"
+    },
+    {
+      "path": "src/assets/userbw.png",
+      "sha1": "b267875c81a149950f2263251f60f70fb4d0324e"
+    },
+    {
+      "path": "src/assets/userwhite.png",
+      "sha1": "a3b2aff26f393815d20f6dba7cd94411bdf2c533"
+    },
+    {
+      "path": "src/assets/verify.png",
+      "sha1": "133ba2c38a2ce4252c259131ab355001f6d0e01a"
+    },
+    {
+      "path": "src/assets/visa.png",
+      "sha1": "0217216034f823e84041ec3255592ef7fcf1f5af"
+    },
+    {
+      "path": "src/assets/wallet.png",
+      "sha1": "b3da05d399ad7ce3cbd9dc404b140104a9b60488"
+    }
+  ]
+}

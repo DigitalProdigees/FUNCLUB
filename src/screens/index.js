@@ -1,0 +1,71 @@
+import GetStarted from './Auth/GetStarted';
+import Login from './Auth/Login';
+import SignUp from './Auth/SignUp';
+import ForgotPassword from './Auth/ForgotPassword';
+import Verification from './Auth/Verificaion';
+import SetNewPassword from './Auth/SetNewPassword';
+import TermsAndCondition from './Auth/TermsAndCondition';
+import SuccessScreen from './Auth/SuccessScreen';
+import ForgotPasswordLinkSent from './Auth/ForgotPasswordLinkSent';
+import AppIntroSlider from './Auth/AppIntroSlider';
+import Home from './App/Home';
+import Settings from './App/Settings';
+import Profile from './App/Profile';
+import Events from './App/Events';
+import Contests from './App/Contests';
+import Contact from './App/Contact';
+import AddNewPost from './App/AddNewPost';
+import AddTitleAndDescription from './App/AddTitleAndDescription';
+import Badges from './App/Badges';
+import PurchaseHistory from './App/PurchaseHistory';
+import EnterContest from './App/EnterContest';
+import Followers from './App/Followers';
+import EnterContesUser from './App/EnterContestUser';
+import Following from './App/Following';
+import EditProfile from './App/EditProfile';
+import UserProfile from './App/UserProfile';
+import UserVerification from './App/UserVerification';
+import UserVerificationOtp from './App/UserVerificationOtp';
+import UserVerificationSuccess from './App/UserVerificationSuccess';
+import AddNewEvent from './App/AddNewEvent';
+import MyEvents from './App/MyEvents';
+import EventDetails from './App/EventDetails';
+import Checkout from './App/Checkout';
+import CompleteYourProfile from './Auth/CompleteYourProfile';
+
+export {
+    Login,
+    GetStarted,
+    EditProfile,
+    UserProfile,
+    SignUp,
+    ForgotPassword,
+    Verification,
+    SetNewPassword,
+    TermsAndCondition,
+    SuccessScreen,
+    ForgotPasswordLinkSent,
+    AppIntroSlider,
+    Following,
+    Home,
+    Profile,
+    Events,
+    Contests,
+    Contact,
+    AddNewPost,
+    AddTitleAndDescription,
+    Badges,
+    PurchaseHistory,
+    AddNewEvent,
+    EnterContest,
+    EnterContesUser,
+    Settings,
+    Followers,
+    UserVerification,
+    UserVerificationOtp,
+    UserVerificationSuccess,
+    MyEvents,
+    EventDetails,
+    Checkout,
+    CompleteYourProfile
+}
