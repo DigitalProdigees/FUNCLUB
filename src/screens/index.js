@@ -30,42 +30,56 @@ import UserVerificationSuccess from './App/UserVerificationSuccess';
 import AddNewEvent from './App/AddNewEvent';
 import MyEvents from './App/MyEvents';
 import EventDetails from './App/EventDetails';
+import EventPreview from './App/EventPreview';
 import Checkout from './App/Checkout';
+import CheckoutStepTwo from './App/CheckoutStepTwo';
+import CheckoutStepThree from './App/CheckoutStepThree';
+import CheckoutStepFour from './App/CheckoutStepFour';
+import PrivacyPolicy from './App/PrivacyPolicy';
+import SettingsV2 from './App/SettingsV2';
+import ContestEntryForm from './App/ContestEntryForm';
 import CompleteYourProfile from './Auth/CompleteYourProfile';
 
 export {
-    Login,
-    GetStarted,
-    EditProfile,
-    UserProfile,
-    SignUp,
-    ForgotPassword,
-    Verification,
-    SetNewPassword,
-    TermsAndCondition,
-    SuccessScreen,
-    ForgotPasswordLinkSent,
-    AppIntroSlider,
-    Following,
-    Home,
-    Profile,
-    Events,
-    Contests,
-    Contact,
-    AddNewPost,
-    AddTitleAndDescription,
-    Badges,
-    PurchaseHistory,
-    AddNewEvent,
-    EnterContest,
-    EnterContesUser,
-    Settings,
-    Followers,
-    UserVerification,
-    UserVerificationOtp,
-    UserVerificationSuccess,
-    MyEvents,
-    EventDetails,
-    Checkout,
-    CompleteYourProfile
-}
+  Login,
+  GetStarted,
+  EditProfile,
+  UserProfile,
+  SignUp,
+  ForgotPassword,
+  Verification,
+  SetNewPassword,
+  TermsAndCondition,
+  SuccessScreen,
+  ForgotPasswordLinkSent,
+  AppIntroSlider,
+  Following,
+  Home,
+  Profile,
+  Events,
+  Contests,
+  Contact,
+  AddNewPost,
+  AddTitleAndDescription,
+  Badges,
+  PurchaseHistory,
+  AddNewEvent,
+  EnterContest,
+  EnterContesUser,
+  Settings,
+  Followers,
+  UserVerification,
+  UserVerificationOtp,
+  UserVerificationSuccess,
+  MyEvents,
+  EventDetails,
+  EventPreview,
+  Checkout,
+  CheckoutStepTwo,
+  CheckoutStepThree,
+  CheckoutStepFour,
+  PrivacyPolicy,
+  SettingsV2,
+  ContestEntryForm,
+  CompleteYourProfile,
+};

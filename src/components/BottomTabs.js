@@ -78,15 +78,20 @@ const BottomTabs = () => {
                   />
                 </TouchableOpacity>
               ))}
-              {/* Floating Plus Button overlaying the tab bar (Home only) */}
+              {/* Floating Plus Button overlaying the tab bar (Home, Events, Contests) */}
               {(props.state.routes[props.state.index]?.name === 'Home' ||
-                props.state.routes[props.state.index]?.name === 'Events') && (
+                props.state.routes[props.state.index]?.name === 'Events' ||
+                props.state.routes[props.state.index]?.name === 'Contests') && (
                 <TouchableOpacity
                   onPress={() => {
                     const active = props.state.routes[props.state.index]?.name;
-                    NavigationService.navigate(
-                      active === 'Events' ? 'AddNewEvent' : 'AddNewPost',
-                    );
+                    let routeName = 'AddNewPost';
+                    if (active === 'Events') {
+                      routeName = 'AddNewEvent';
+                    } else if (active === 'Contests') {
+                      routeName = 'EnterContest';
+                    }
+                    NavigationService.navigate(routeName);
                   }}
                   style={styles.plusButton}
                   activeOpacity={0.9}>

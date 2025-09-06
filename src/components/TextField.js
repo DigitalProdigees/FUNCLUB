@@ -13,12 +13,19 @@ function TextField({
   noOfLines = 1,
   placeholder = '',
   disable = true,
+  centered = false, // New prop for center alignment
 }) {
   return (
     <>
       <TextInput
         style={{
           ...styles.input,
+          // Override padding when centered
+          ...(centered && {
+            paddingLeft: 5,
+            paddingRight: 5,
+            textAlign: 'center',
+          }),
           ...style,
           textAlignVertical: multiline ? 'top' : 'center',
         }}
@@ -40,7 +47,6 @@ export default memo(TextField);
 
 const styles = StyleSheet.create({
   iconStyle: {
-    // right:true,
     position: 'absolute',
     zIndex: 100,
     top: Metrix.VerticalSize(22),

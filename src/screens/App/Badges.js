@@ -1,67 +1,104 @@
-import { ScrollView, StyleSheet, Text, View } from 'react-native'
-import React, { useState } from 'react';
+import {ScrollView, StyleSheet, Text, View} from 'react-native';
+import React from 'react';
 import gStyle from '../styles';
-import { Button, DottedCard, Header, TextField } from '../../components';
-import { AppData, Colors, Icons, Metrix } from '../../config';
-import { fonts } from '../../config/Constants';
+import {DottedCard, Header} from '../../components';
+import {Colors, Icons, Metrix} from '../../config';
+import {fonts} from '../../config/Constants';
 
-const userBadges = [
-  {
-    id: 1,
-    name:'Public Figure',
-    color: 'yellow'
-  },
-  {
-    id: 2,
-    name:'Celebrity',
-    color: '#14FF00'
+const verifiedBadges = [
+  {id: 1, name: 'Public Figure', color: '#FFD400'},
+  {id: 2, name: 'Celebrity', color: '#14FF00'},
+];
 
-  },
-  {
-    id: 3,
-    name: "Active FunCluber",
-    color: 'yellow'
-  }
-]
+const activityBadges = [{id: 3, name: 'Active FunCluber', color: '#FFD400'}];
 
-const Badges = () => {   
+const Badges = () => {
   return (
     <View style={gStyle.container}>
-      <Header back={true} title={"Badges"} />
+      <Header back={true} title={'Badges'} />
       <ScrollView
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
           paddingHorizontal: Metrix.HorizontalSize(20),
           paddingVertical: Metrix.VerticalSize(40),
         }}
-        style={styles.mainContainer}
-      >
+        style={styles.mainContainer}>
+        <Text
+          style={{
+            color: Colors.white,
+            fontFamily: fonts.Medium,
+          }}>
+          Verified Badges:
+        </Text>
 
-<Text style={{color: Colors.white, fontFamily: fonts.Light}}>Verified Badges</Text>
-
-        <View style={{marginVertical: Metrix.VerticalSize(10)}}>
-          {
-            userBadges?.map(val=>(
-              <View style={{marginVertical: Metrix.VerticalSize(10)}} key={val?.id?.toString()}>
-              <DottedCard 
-                  cardStyle={{borderColor: val?.color, backgroundColor: 'transparent' }}
-                  children={
-                      <View style={{flexDirection: 'row', justifyContent: 'center', alignItems: 'center'}}>
-                          <Icons.MaterialIcons name={'verified'} color={ val?.color} size={Metrix.customFontSize(16)} />
-                          <Text style={{color:  val?.color, fontFamily: fonts.Medium}}>{'   '}{val?.name}</Text>
-                      </View>
-                  }
+        <View style={{marginVertical: Metrix.VerticalSize(5)}}>
+          {verifiedBadges.map(val => (
+            <View
+              style={{marginVertical: Metrix.VerticalSize(10)}}
+              key={val?.id?.toString()}>
+              <DottedCard
+                cardStyle={{
+                  borderColor: val?.color,
+                  backgroundColor: 'transparent',
+                }}
+                children={
+                  <View style={{flexDirection: 'row', alignItems: 'center'}}>
+                    <Icons.MaterialIcons
+                      name={'verified'}
+                      color={val?.color}
+                      size={Metrix.customFontSize(18)}
+                    />
+                    <Text style={{color: val?.color, fontFamily: fonts.Medium}}>
+                      {'  '}
+                      {val?.name}
+                    </Text>
+                  </View>
+                }
               />
-
-                </View>
-            ))
-          }
+            </View>
+          ))}
         </View>
-        
+
+        <Text
+          style={{
+            color: Colors.white,
+            fontFamily: fonts.Medium,
+            marginTop: Metrix.VerticalSize(10),
+          }}>
+          Activity Badges:
+        </Text>
+
+        <View style={{marginVertical: Metrix.VerticalSize(5)}}>
+          {activityBadges.map(val => (
+            <View
+              style={{marginVertical: Metrix.VerticalSize(10)}}
+              key={val?.id?.toString()}>
+              <DottedCard
+                cardStyle={{
+                  borderColor: val?.color,
+                  backgroundColor: 'transparent',
+                }}
+                children={
+                  <View style={{flexDirection: 'row', alignItems: 'center'}}>
+                    <Icons.MaterialIcons
+                      name={'verified'}
+                      color={val?.color}
+                      size={Metrix.customFontSize(18)}
+                    />
+                    <Text style={{color: val?.color, fontFamily: fonts.Medium}}>
+                      {'  '}
+                      {val?.name}
+                    </Text>
+                  </View>
+                }
+              />
+            </View>
+          ))}
+        </View>
       </ScrollView>
     </View>
   );
-}
+};
 
 export default Badges;
 
@@ -74,6 +111,6 @@ const styles = StyleSheet.create({
     color: Colors.textLightGray,
     fontSize: Metrix.customFontSize(14),
     fontFamily: fonts.Regular,
-    lineHeight: Metrix.VerticalSize(20)
-  }
+    lineHeight: Metrix.VerticalSize(20),
+  },
 });

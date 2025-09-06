@@ -96,4 +96,5 @@ export default Images = {
   sunbw: require('../assets/sunbw.png'),
   uploadbw: require('../assets/uploadbw.png'),
   userbw: require('../assets/userbw.png'),
+  selected: require('../assets/selected.png'),
 };

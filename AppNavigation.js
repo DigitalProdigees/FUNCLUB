@@ -1,4 +1,3 @@
-/* eslint-disable prettier/prettier */
 import * as React from 'react';
 import {NavigationContainer} from '@react-navigation/native';
 import {createStackNavigator} from '@react-navigation/stack';
@@ -10,10 +9,17 @@ import {
   AppIntroSlider,
   Badges,
   Checkout,
+  CheckoutStepTwo,
+  CheckoutStepThree,
+  CheckoutStepFour,
+  PrivacyPolicy,
+  SettingsV2,
+  ContestEntryForm,
   Contact,
   EditProfile,
   EnterContesUser,
   EnterContest,
+  EventPreview,
   EventDetails,
   Followers,
   Following,
@@ -105,7 +111,14 @@ const UserStack = () => {
       />
       <Stack.Screen name="AddNewEvent" component={AddNewEvent} />
       <Stack.Screen name="MyEvents" component={MyEvents} />
+      <Stack.Screen name="EventPreview" component={EventPreview} />
       <Stack.Screen name="EventDetails" component={EventDetails} />
+      <Stack.Screen name="CheckoutStepTwo" component={CheckoutStepTwo} />
+      <Stack.Screen name="CheckoutStepThree" component={CheckoutStepThree} />
+      <Stack.Screen name="CheckoutStepFour" component={CheckoutStepFour} />
+      <Stack.Screen name="PrivacyPolicy" component={PrivacyPolicy} />
+      <Stack.Screen name="SettingsV2" component={SettingsV2} />
+      <Stack.Screen name="ContestEntryForm" component={ContestEntryForm} />
       <Stack.Screen name="Checkout" component={Checkout} />
     </Stack.Navigator>
   );

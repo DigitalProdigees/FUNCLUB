@@ -58,6 +58,10 @@ const AddNewEvent = () => {
   const [showEndPicker, setShowEndPicker] = useState(false);
   const [endDate, setEndDate] = useState('');
   const [ticketPrice, setTicketPrice] = useState('$');
+  const [startDateValue, setStartDateValue] = useState(null);
+  const [endDateValue, setEndDateValue] = useState(null);
+  const [showStartDatePicker, setShowStartDatePicker] = useState(false);
+  const [showEndDatePicker, setShowEndDatePicker] = useState(false);
   // Handler for bell icon press
   const handleBellPress = () => {
     console.log('Bell icon pressed');
@@ -71,6 +75,32 @@ const AddNewEvent = () => {
       />
     </TouchableOpacity>
   );
+  const todayMidnight = React.useMemo(() => {
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    return d;
+  }, []);
+  const isDateInPast = d => {
+    if (!d) {
+      return false;
+    }
+    const cmp = new Date(d);
+    cmp.setHours(0, 0, 0, 0);
+    return cmp < todayMidnight;
+  };
+  const normalizeDateToMidnight = d => {
+    const nd = new Date(d);
+    nd.setHours(0, 0, 0, 0);
+    return nd;
+  };
+  const isPastDateSelected =
+    isDateInPast(startDateValue) || isDateInPast(endDateValue);
+  const isEndBeforeStart =
+    startDateValue && endDateValue
+      ? normalizeDateToMidnight(endDateValue) <
+        normalizeDateToMidnight(startDateValue)
+      : false;
+  const isCreateDisabled = isPastDateSelected || isEndBeforeStart;
   return (
     <View style={gStyle.imgBg}>
       <Header back={true} title={'Add New Event'} right={<BellIcon />} />
@@ -285,9 +315,11 @@ const AddNewEvent = () => {
                   <Text style={{color: Colors.white, fontFamily: fonts.Light}}>
                     Start Date
                   </Text>
-                  <TextField
-                    value={startDate}
-                    onChangeText={text => setStartDate(text)}
+                  <Button
+                    btnStyle={{backgroundColor: Colors.secondary}}
+                    textStyle={{color: Colors.white}}
+                    buttonText={startDate ? startDate : 'Select Date'}
+                    onPress={() => setShowStartDatePicker(true)}
                   />
                 </View>
                 <View style={{width: '48%'}}>
@@ -314,9 +346,11 @@ const AddNewEvent = () => {
                   <Text style={{color: Colors.white, fontFamily: fonts.Light}}>
                     End Date
                   </Text>
-                  <TextField
-                    value={endDate}
-                    onChangeText={text => setEndDate(text)}
+                  <Button
+                    btnStyle={{backgroundColor: Colors.secondary}}
+                    textStyle={{color: Colors.white}}
+                    buttonText={endDate ? endDate : 'Select Date'}
+                    onPress={() => setShowEndDatePicker(true)}
                   />
                 </View>
                 <View style={{width: '48%'}}>
@@ -353,21 +387,29 @@ const AddNewEvent = () => {
                   Ticket Price
                 </Text>
                 <TextField
+                  centered={true} // Add this prop
                   style={{
-                    textAlign: 'center',
                     color: Colors.primary,
                     borderWidth: 1,
                     borderColor: Colors.primary,
                     borderStyle: 'dashed',
                   }}
+                  keyboardType={'numeric'}
                   value={ticketPrice}
-                  onChangeText={text => setTicketPrice(text)}
+                  onChangeText={text => {
+                    const withoutDollar = (text || '').replace(/\$/g, '');
+                    const digitsOnly = withoutDollar.replace(/[^0-9]/g, '');
+                    const next = `$${digitsOnly}`;
+                    setTicketPrice(next);
+                  }}
                 />
               </View>
 
               <View style={{marginTop: Metrix.VerticalSize(30)}}>
                 <Button
                   buttonText={'Create Event'}
+                  disabled={isCreateDisabled}
+                  btnStyle={isCreateDisabled ? {opacity: 0.6} : {}}
                   onPress={() => NavigationService.navigate('')}
                 />
               </View>
@@ -487,10 +529,10 @@ const AddNewEvent = () => {
             mode="time"
             is24Hour={false}
             display="spinner"
-            onChange={(event, date) => {
-              if (date) {
-                setStartTimeDate(date);
-                setStartTime(moment(date).format('hh:mm A'));
+            onChange={(event, selectedTime) => {
+              if (selectedTime) {
+                setStartTimeDate(selectedTime);
+                setStartTime(moment(selectedTime).format('hh:mm A'));
               }
             }}
           />
@@ -509,17 +551,82 @@ const AddNewEvent = () => {
           alignItems: 'center',
           paddingBottom: Metrix.VerticalSize(10),
         }}>
+        {showStartDatePicker && (
+          <DateTimePicker
+            value={startDateValue || new Date()}
+            mode="date"
+            display="spinner"
+            minimumDate={todayMidnight}
+            onChange={(event, selectedDate) => {
+              setShowStartDatePicker(false);
+              if (selectedDate) {
+                // normalize to today if user selected a past date
+                let normalizedStart = selectedDate;
+                const s = new Date(selectedDate);
+                s.setHours(0, 0, 0, 0);
+                if (s < todayMidnight) {
+                  normalizedStart = todayMidnight;
+                }
+                setStartDateValue(normalizedStart);
+                setStartDate(
+                  moment(normalizedStart).format('D MMM YY').toLowerCase(),
+                );
+                // if end is set and became < start, auto-fix to start
+                if (endDateValue) {
+                  const s2 = new Date(normalizedStart);
+                  s2.setHours(0, 0, 0, 0);
+                  const e = new Date(endDateValue);
+                  e.setHours(0, 0, 0, 0);
+                  if (e < s2) {
+                    setEndDateValue(normalizedStart);
+                    setEndDate(
+                      moment(normalizedStart).format('D MMM YY').toLowerCase(),
+                    );
+                  }
+                }
+              }
+            }}
+          />
+        )}
+        {showEndDatePicker && (
+          <DateTimePicker
+            value={endDateValue || new Date()}
+            mode="date"
+            display="spinner"
+            minimumDate={startDateValue || undefined}
+            onChange={(event, selectedDate) => {
+              setShowEndDatePicker(false);
+              if (selectedDate) {
+                // enforce end >= start
+                let normalizedSelected = selectedDate;
+                if (startDateValue) {
+                  const s = new Date(startDateValue);
+                  s.setHours(0, 0, 0, 0);
+                  const e = new Date(selectedDate);
+                  e.setHours(0, 0, 0, 0);
+                  if (e < s) {
+                    normalizedSelected = startDateValue;
+                  }
+                }
+                setEndDateValue(normalizedSelected);
+                setEndDate(
+                  moment(normalizedSelected).format('D MMM YY').toLowerCase(),
+                );
+              }
+            }}
+          />
+        )}
         {date && (
           <DateTimePicker
             value={endTimeDate}
             mode="time"
             is24Hour={false}
             display="spinner"
-            onChange={(event, date) => {
+            onChange={(event, selectedTime) => {
               setDate(false);
-              if (date) {
-                setEndTimeDate(date);
-                setEndTime(moment(date).format('hh:mm A'));
+              if (selectedTime) {
+                setEndTimeDate(selectedTime);
+                setEndTime(moment(selectedTime).format('hh:mm A'));
                 setDate(false);
               }
             }}
@@ -528,14 +635,14 @@ const AddNewEvent = () => {
         {startdate1 && (
           <DateTimePicker
             value={startTimeDate}
-            mode="datetime"
+            mode="time"
             is24Hour={false}
             display="spinner"
-            onChange={(event, date) => {
+            onChange={(event, selectedTime) => {
               setStartdate1(false);
-              if (date) {
-                setStartTimeDate(date);
-                setStartTime(moment(date).format('hh:mm A'));
+              if (selectedTime) {
+                setStartTimeDate(selectedTime);
+                setStartTime(moment(selectedTime).format('hh:mm A'));
                 setStartdate1(false);
               }
             }}

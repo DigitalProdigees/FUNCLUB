@@ -18,7 +18,7 @@ const ContestCard = () => {
     <TouchableOpacity style={{marginVertical: Metrix.VerticalSize(10)}}>
       <DottedCard
         cardStyle={{borderColor: Colors.primary}}
-        onPress={() => NavigationService.navigate('EventDetails')}
+        onPress={() => NavigationService.navigate('EventPreview')}
         children={
           <View style={{}}>
             <View
