@@ -4,9 +4,10 @@ import {NavigationService} from '.';
 import {ToastError} from './Constants';
 import {Store} from '../redux';
 import {AuthAction, LoaderAction} from '../redux/Actions';
-import {BASE_URL} from '../../env';
+// import {BASE_URL} from '../../env';
 
-export var baseUrl = BASE_URL;
+// Mock base URL for frontend testing
+export var baseUrl = 'https://mock-api.example.com';
 
 export const Img_url = '';
 

@@ -7,6 +7,7 @@ import {Colors, Images, Metrix, NavigationService} from '../../config';
 import {AuthScreensTitle, Button} from '../../components';
 import {TouchableOpacity} from 'react-native-gesture-handler';
 import {fonts} from '../../config/Constants';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const data = [
   {
@@ -35,7 +36,9 @@ const data = [
 const AppIntroSlider = () => {
   const [index, setIndex] = useState(0);
 
-  const skip = () => {
+  const skip = async () => {
+    // Mark onboarding as completed
+    await AsyncStorage.setItem('onboarding_completed', 'true');
     NavigationService.navigate('Login');
   };
   const showSkip = data[index].id !== '1';
@@ -100,11 +103,15 @@ const AppIntroSlider = () => {
         <View style={{width: '50%'}}>
           <Button
             buttonText={'Next'}
-            onPress={() =>
-              index == 2
-                ? NavigationService.navigate('GetStarted')
-                : setIndex(index + 1)
-            }
+            onPress={async () => {
+              if (index == 2) {
+                // Mark onboarding as completed when user finishes all slides
+                await AsyncStorage.setItem('onboarding_completed', 'true');
+                NavigationService.navigate('GetStarted');
+              } else {
+                setIndex(index + 1);
+              }
+            }}
             btnStyle={{paddingVertical: Metrix.VerticalSize(15)}}
           />
         </View>

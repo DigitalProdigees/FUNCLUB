@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "578000340095",
+    "project_id": "fanclub-e6f7c",
+    "storage_bucket": "fanclub-e6f7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578000340095:android:4ced022008549f3a186b4a",
+        "android_client_info": {
+          "package_name": "com.funclub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGBjt7NgT6mbqOzHf4ys2X3ElLTRwKnOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

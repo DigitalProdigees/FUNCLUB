@@ -5,6 +5,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React from 'react';
 import {Colors, Icons, Metrix, NavigationService} from '../../config';
@@ -18,7 +19,7 @@ const Home = () => {
   console.log('useSelectoruseSelectoruseSelectoruseSelector', user);
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <StatusBar backgroundColor={Colors.appBgColor} />
       <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
         <View style={styles.dahsboardHeader}>
@@ -63,7 +64,7 @@ const Home = () => {
       </View>
 
       {/** Floating button moved into tab bar overlay */}
-    </View>
+    </SafeAreaView>
   );
 };
 

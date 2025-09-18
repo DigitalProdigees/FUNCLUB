@@ -12,7 +12,6 @@
 		038BBD04CC17468194A805D7 /* IBMPlexSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 91EBA5E338B64ABD990D166A /* IBMPlexSans-Light.ttf */; };
 		0A6FA67E1FBB46168B9EA56A /* google_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 1231706DF98648D8BA945DE3 /* google_icon.png */; };
 		0C491AE3935740AD8E87891D /* black.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 63788D6C45934F13BCEB6785 /* black.jpg */; };
-		0C80B921A6F3F58F76C31292 /* libPods-funclub.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-funclub.a */; };
 		0D0E7FF1B717458AA3E42E82 /* clock.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CA42576270545ECAB0B89DE /* clock.png */; };
 		1030B1C3EFD4407C9D22C9B8 /* settings.png in Resources */ = {isa = PBXBuildFile; fileRef = EF11E57C0DD74694B143A99D /* settings.png */; };
 		10D299CDD02B438CB6E9A5DA /* shield_cross_black.png in Resources */ = {isa = PBXBuildFile; fileRef = 5D1236CA9D0B4AD1B5212EAD /* shield_cross_black.png */; };
@@ -21,6 +20,7 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
 		14631ABC8BDD402E81D7AA6E /* wallet.png in Resources */ = {isa = PBXBuildFile; fileRef = 33AF57DEF16B43E6AECFB7C8 /* wallet.png */; };
+		18CF5E7D2E7C3D6000CA608B /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 18CF5E7C2E7C3D6000CA608B /* GoogleService-Info.plist */; };
 		19A6AD7A3D4E4ED8BE13C03C /* americanExpress.png in Resources */ = {isa = PBXBuildFile; fileRef = D139E31F5E3842E5A0E8ED58 /* americanExpress.png */; };
 		1B9BEACFFCF44749A2EAA58A /* briefcase.png in Resources */ = {isa = PBXBuildFile; fileRef = 9E732B2C5BF442DBB16100E0 /* briefcase.png */; };
 		1ECCF9ABC72B43BA885CDA8B /* mastercard.png in Resources */ = {isa = PBXBuildFile; fileRef = 1F3BBCEB87E643D982ABCC1C /* mastercard.png */; };
@@ -61,7 +61,6 @@
 		706B5ADAD6C6463FBAAC77D4 /* document.png in Resources */ = {isa = PBXBuildFile; fileRef = 29F10EE99C5247D3841643CF /* document.png */; };
 		72059F9875844B84B2929471 /* user_create_trip.png in Resources */ = {isa = PBXBuildFile; fileRef = DDB6366A52964C6B940252BE /* user_create_trip.png */; };
 		7317E2E5A1CD46838CA818A2 /* info.png in Resources */ = {isa = PBXBuildFile; fileRef = 41FA02A0B97B43D9904BC70D /* info.png */; };
-		7699B88040F8A987B510C191 /* libPods-funclub-funclubTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-funclub-funclubTests.a */; };
 		7C4F1523BDA34F05AA03CF71 /* contest.png in Resources */ = {isa = PBXBuildFile; fileRef = E762C07A896541B5AE1E6896 /* contest.png */; };
 		7CC1C024BAC24A77BBC8506C /* briefcasewhite.png in Resources */ = {isa = PBXBuildFile; fileRef = 82D472F0F177489F89F837BD /* briefcasewhite.png */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
@@ -138,7 +137,7 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = funclub/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = funclub/Info.plist; sourceTree = "<group>"; };
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = funclub/main.m; sourceTree = "<group>"; };
-		19F6CBCC0A4E27FBF8BF4A61 /* libPods-funclub-funclubTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-funclub-funclubTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		18CF5E7C2E7C3D6000CA608B /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		1B0EF97A7ECC4D018D019174 /* get_started_image.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = get_started_image.png; path = ../src/assets/get_started_image.png; sourceTree = "<group>"; };
 		1E15BE6F6ACB42C8A9D79F39 /* IBMPlexSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "IBMPlexSans-SemiBold.ttf"; path = "../src/assets/Fonts/IBMPlexSans-SemiBold.ttf"; sourceTree = "<group>"; };
 		1F3BBCEB87E643D982ABCC1C /* mastercard.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = mastercard.png; path = ../src/assets/mastercard.png; sourceTree = "<group>"; };
@@ -149,7 +148,6 @@
 		32E0E6246E624C828985EEFE /* peopleblue.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = peopleblue.png; path = ../src/assets/peopleblue.png; sourceTree = "<group>"; };
 		33AF57DEF16B43E6AECFB7C8 /* wallet.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = wallet.png; path = ../src/assets/wallet.png; sourceTree = "<group>"; };
 		35546513124145A69F0A0D64 /* peoplewhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = peoplewhite.png; path = ../src/assets/peoplewhite.png; sourceTree = "<group>"; };
-		3B4392A12AC88292D35C810B /* Pods-funclub.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub.debug.xcconfig"; path = "Target Support Files/Pods-funclub/Pods-funclub.debug.xcconfig"; sourceTree = "<group>"; };
 		3C78F3E3861243C382777C0E /* messagewhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = messagewhite.png; path = ../src/assets/messagewhite.png; sourceTree = "<group>"; };
 		415BAC490F074B579BDAB1AF /* pic3.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = pic3.png; path = ../src/assets/pic3.png; sourceTree = "<group>"; };
 		41C72208AAF44123868B9900 /* upload_image.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = upload_image.png; path = ../src/assets/upload_image.png; sourceTree = "<group>"; };
@@ -162,12 +160,9 @@
 		53E258D20DE44FBB9CD17BB3 /* upload.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = upload.png; path = ../src/assets/upload.png; sourceTree = "<group>"; };
 		53F614485010494D9410AB10 /* uploadbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = uploadbw.png; path = ../src/assets/uploadbw.png; sourceTree = "<group>"; };
 		56C2E16AF2E7471F9422B5C1 /* flightbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = flightbw.png; path = ../src/assets/flightbw.png; sourceTree = "<group>"; };
-		5709B34CF0A7D63546082F79 /* Pods-funclub.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub.release.xcconfig"; path = "Target Support Files/Pods-funclub/Pods-funclub.release.xcconfig"; sourceTree = "<group>"; };
 		5A08EA4E7E114EF292B93498 /* link.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = link.png; path = ../src/assets/link.png; sourceTree = "<group>"; };
-		5B7EB9410499542E8C5724F5 /* Pods-funclub-funclubTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub-funclubTests.debug.xcconfig"; path = "Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests.debug.xcconfig"; sourceTree = "<group>"; };
 		5BBE92DAAD3E42E1B0CCE443 /* notes.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = notes.png; path = ../src/assets/notes.png; sourceTree = "<group>"; };
 		5D1236CA9D0B4AD1B5212EAD /* shield_cross_black.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = shield_cross_black.png; path = ../src/assets/shield_cross_black.png; sourceTree = "<group>"; };
-		5DCACB8F33CDC322A6C60F78 /* libPods-funclub.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-funclub.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		615980E756A041DE8F000ABF /* document_text.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = document_text.png; path = ../src/assets/document_text.png; sourceTree = "<group>"; };
 		63788D6C45934F13BCEB6785 /* black.jpg */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = black.jpg; path = ../src/assets/black.jpg; sourceTree = "<group>"; };
 		74A582800D704675B310EB54 /* home.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = home.png; path = ../src/assets/home.png; sourceTree = "<group>"; };
@@ -180,7 +175,6 @@
 		83BD8F7E617A45E88FDB892B /* message.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = message.png; path = ../src/assets/message.png; sourceTree = "<group>"; };
 		888610AFF0194BE38B3F1644 /* sunbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = sunbw.png; path = ../src/assets/sunbw.png; sourceTree = "<group>"; };
 		89C3F0C232D7478780CDB1E5 /* calendarbw.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = calendarbw.png; path = ../src/assets/calendarbw.png; sourceTree = "<group>"; };
-		89C6BE57DB24E9ADA2F236DE /* Pods-funclub-funclubTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-funclub-funclubTests.release.xcconfig"; path = "Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests.release.xcconfig"; sourceTree = "<group>"; };
 		8B0F8427CB674EF2A12ABA3B /* contestwhite.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = contestwhite.png; path = ../src/assets/contestwhite.png; sourceTree = "<group>"; };
 		8C2B5A06FA4A43F09654896F /* travelbag.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = travelbag.png; path = ../src/assets/travelbag.png; sourceTree = "<group>"; };
 		8FED951F4EC74753A20696FB /* success.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = success.png; path = ../src/assets/success.png; sourceTree = "<group>"; };
@@ -236,7 +230,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7699B88040F8A987B510C191 /* libPods-funclub-funclubTests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -244,7 +237,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0C80B921A6F3F58F76C31292 /* libPods-funclub.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -371,6 +363,7 @@
 			isa = PBXGroup;
 			children = (
 				C1A065762D47A8E6005CE903 /* funclub.entitlements */,
+				18CF5E7C2E7C3D6000CA608B /* GoogleService-Info.plist */,
 				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
 				13B07FB01A68108700A75B9A /* AppDelegate.mm */,
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
@@ -385,8 +378,6 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				5DCACB8F33CDC322A6C60F78 /* libPods-funclub.a */,
-				19F6CBCC0A4E27FBF8BF4A61 /* libPods-funclub-funclubTests.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -426,10 +417,6 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				3B4392A12AC88292D35C810B /* Pods-funclub.debug.xcconfig */,
-				5709B34CF0A7D63546082F79 /* Pods-funclub.release.xcconfig */,
-				5B7EB9410499542E8C5724F5 /* Pods-funclub-funclubTests.debug.xcconfig */,
-				89C6BE57DB24E9ADA2F236DE /* Pods-funclub-funclubTests.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -441,12 +428,9 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "funclubTests" */;
 			buildPhases = (
-				A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */,
 				00E356EA1AD99517003FC87E /* Sources */,
 				00E356EB1AD99517003FC87E /* Frameworks */,
 				00E356EC1AD99517003FC87E /* Resources */,
-				C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */,
-				F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -462,13 +446,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "funclub" */;
 			buildPhases = (
-				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
-				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
-				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -614,6 +595,7 @@
 				37B980DB9994440E9949AF4B /* link.png in Resources */,
 				E3BAEABDA2BD40138B0B3D65 /* logo.png in Resources */,
 				20D5611B8ACC4C8BB3A4B1EF /* map.png in Resources */,
+				18CF5E7D2E7C3D6000CA608B /* GoogleService-Info.plist in Resources */,
 				455786E4B7CC42E08C56D186 /* slide1.png in Resources */,
 				C53B401D9AA545AFB0D3FD65 /* slide2.png in Resources */,
 				E0BAC7EFF55E44FCBBDE6D92 /* slide3.png in Resources */,
@@ -642,118 +624,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
-		};
-		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-funclub-funclubTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-funclub-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub/Pods-funclub-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-funclub-funclubTests/Pods-funclub-funclubTests-resources.sh\"\n";
-			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
 
@@ -788,7 +658,6 @@
 /* Begin XCBuildConfiguration section */
 		00E356F61AD99517003FC87E /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5B7EB9410499542E8C5724F5 /* Pods-funclub-funclubTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GCC_PREPROCESSOR_DEFINITIONS = (
@@ -815,7 +684,6 @@
 		};
 		00E356F71AD99517003FC87E /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 89C6BE57DB24E9ADA2F236DE /* Pods-funclub-funclubTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COPY_PHASE_STRIP = NO;
@@ -839,7 +707,6 @@
 		};
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-funclub.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
@@ -869,7 +736,6 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-funclub.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
@@ -964,7 +830,10 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
@@ -1032,7 +901,10 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;

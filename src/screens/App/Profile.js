@@ -6,6 +6,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React from 'react';
 import {Colors, Icons, Metrix, NavigationService} from '../../config';
@@ -36,7 +37,7 @@ const profileData = [
 ];
 const Profile = () => {
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
         <View
           style={{
@@ -210,7 +211,7 @@ const Profile = () => {
           color={Colors.black}
         />
       </TouchableOpacity>
-    </View>
+    </SafeAreaView>
   );
 };
 

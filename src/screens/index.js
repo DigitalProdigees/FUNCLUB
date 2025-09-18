@@ -8,6 +8,7 @@ import TermsAndCondition from './Auth/TermsAndCondition';
 import SuccessScreen from './Auth/SuccessScreen';
 import ForgotPasswordLinkSent from './Auth/ForgotPasswordLinkSent';
 import AppIntroSlider from './Auth/AppIntroSlider';
+import OnboardingCheck from './Auth/OnboardingCheck';
 import Home from './App/Home';
 import Settings from './App/Settings';
 import Profile from './App/Profile';
@@ -53,6 +54,7 @@ export {
   SuccessScreen,
   ForgotPasswordLinkSent,
   AppIntroSlider,
+  OnboardingCheck,
   Following,
   Home,
   Profile,

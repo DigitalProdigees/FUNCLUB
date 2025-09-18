@@ -6,6 +6,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React, {useState} from 'react';
 import {Colors, Icons, Images, Metrix, NavigationService} from '../../config';
@@ -71,7 +72,7 @@ const Events = () => {
   const closeModal = () => setShowModalOpen(false);
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
         <View
           style={{
@@ -190,7 +191,7 @@ const Events = () => {
         onCloseModal={closeModal}
         children={<EventFilterModal />}
       />
-    </View>
+    </SafeAreaView>
   );
 };
 

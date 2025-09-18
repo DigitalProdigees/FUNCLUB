@@ -12,6 +12,7 @@ import {
   Image,
   Platform,
   StatusBar,
+  SafeAreaView,
 } from 'react-native';
 import React, {useState} from 'react';
 import gStyle from '../styles';
@@ -33,7 +34,9 @@ import {
   TextField,
 } from '../../components';
 import Toast from 'react-native-toast-message';
-import {CRYPTO_JS_DECRYPION_KEY} from '../../../env';
+// import {CRYPTO_JS_DECRYPION_KEY} from '../../../env';
+// Mock encryption key for frontend testing
+const CRYPTO_JS_DECRYPION_KEY = 'mock-encryption-key-for-frontend-testing';
 import CryptoJS from 'crypto-js';
 import {useDispatch} from 'react-redux';
 import {AuthMiddleware} from '../../redux/Middlewares';
@@ -102,7 +105,7 @@ const SignUp = () => {
   };
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <StatusBar backgroundColor={Colors.appBgColor} />
       {!passwordValidityCheck(password) && <Toast config={toastConfig} />}
       <ScrollView showsVerticalScrollIndicator={false}>
@@ -246,7 +249,7 @@ const SignUp = () => {
           </View>
         </View>
       </ScrollView>
-    </View>
+    </SafeAreaView>
   );
 };
 

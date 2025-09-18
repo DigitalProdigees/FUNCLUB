@@ -1,4 +1,4 @@
-import {StatusBar, StyleSheet} from 'react-native';
+import {StatusBar, StyleSheet, SafeAreaView} from 'react-native';
 import {Colors, Metrix} from '../config';
 import {fonts} from '../config/Constants';
 
@@ -15,6 +15,10 @@ export default StyleSheet.create({
     fontSize: Metrix.customFontSize(12),
   },
   container: {
+    flex: 1,
+    backgroundColor: Colors.appBgColor,
+  },
+  safeAreaContainer: {
     flex: 1,
     backgroundColor: Colors.appBgColor,
   },

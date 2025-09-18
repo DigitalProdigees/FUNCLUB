@@ -1,11 +1,17 @@
 #import "AppDelegate.h"
 
 #import <React/RCTBundleURLProvider.h>
+// #import <Firebase.h> // Commented out for frontend-only mode
 
 @implementation AppDelegate
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
+  // Firebase initialization commented out for frontend-only mode
+  // if ([FIRApp defaultApp] == nil) {
+    // [FIRApp configure]; // Commented out for frontend-only mode
+  // }
+
   self.moduleName = @"funclub";
   // You can add your custom initial props in the dictionary below.
   // They will be passed down to the ViewController used by React Native.

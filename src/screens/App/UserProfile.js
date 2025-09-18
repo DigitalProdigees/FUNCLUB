@@ -5,6 +5,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React from 'react';
 import {Colors, Icons, Images, Metrix, NavigationService} from '../../config';
@@ -47,7 +48,7 @@ const Share = () => (
 );
 const UserProfile = () => {
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <Header left={<Bar />} right={<Share />} title={'Profile'} />
       <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
         <View
@@ -229,7 +230,7 @@ const UserProfile = () => {
           color={Colors.black}
         />
       </TouchableOpacity>
-    </View>
+    </SafeAreaView>
   );
 };
 

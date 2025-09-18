@@ -36,6 +36,7 @@ const SocialLoginBtns = ({googleLogin, appleLogin}) => {
             style={{
               height: Metrix.VerticalSize(30),
               width: Metrix.VerticalSize(30),
+              left:-1
             }}
           />
         </TouchableOpacity>

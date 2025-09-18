@@ -7,6 +7,7 @@ import {
   AddNewPost,
   AddTitleAndDescription,
   AppIntroSlider,
+  OnboardingCheck,
   Badges,
   Checkout,
   CheckoutStepTwo,
@@ -51,7 +52,7 @@ const AuthStack = () => {
   return (
     <Stack.Navigator
       screenOptions={{headerShown: false, gestureEnabled: false}}
-      initialRouteName="AppIntroSlider">
+      initialRouteName="OnboardingCheck">
       <Stack.Screen name="GetStarted" component={GetStarted} />
       <Stack.Screen name="Login" component={Login} />
       <Stack.Screen name="SignUp" component={SignUp} />
@@ -73,6 +74,7 @@ const AuthStack = () => {
       {/* <Stack.Screen name="SetNewPassword" component={SetNewPassword} /> */}
       <Stack.Screen name="TermsAndConditions" component={TermsAndCondition} />
       <Stack.Screen name="SuccessScreen" component={SuccessScreen} />
+      <Stack.Screen name="OnboardingCheck" component={OnboardingCheck} />
       <Stack.Screen name="AppIntroSlider" component={AppIntroSlider} />
     </Stack.Navigator>
   );

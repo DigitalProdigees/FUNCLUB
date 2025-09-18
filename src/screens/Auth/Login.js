@@ -5,6 +5,7 @@ import {
   TouchableOpacity,
   ScrollView,
   StatusBar,
+  SafeAreaView,
 } from 'react-native';
 import React, {useState} from 'react';
 import gStyle from '../styles';
@@ -24,12 +25,17 @@ import {
 import Toast from 'react-native-toast-message';
 import {AuthMiddleware} from '../../redux/Middlewares';
 import {useDispatch} from 'react-redux';
-import {
-  CRYPTO_JS_DECRYPION_KEY,
-  ANDROID_CLIENT_ID,
-  IOS_CLIENT_ID,
-  WEB_CLIENT_ID,
-} from '../../../env';
+// import {
+//   CRYPTO_JS_DECRYPION_KEY,
+//   ANDROID_CLIENT_ID,
+//   IOS_CLIENT_ID,
+//   WEB_CLIENT_ID,
+// } from '../../../env';
+// Mock values for frontend testing
+const CRYPTO_JS_DECRYPION_KEY = 'mock-encryption-key-for-frontend-testing';
+const ANDROID_CLIENT_ID = 'mock-android-client-id';
+const IOS_CLIENT_ID = 'mock-ios-client-id';
+const WEB_CLIENT_ID = 'mock-web-client-id';
 import CryptoJS from 'crypto-js';
 import {GoogleSignin} from '@react-native-google-signin/google-signin';
 import {appleAuth} from '@invertase/react-native-apple-authentication';
@@ -170,7 +176,7 @@ const Login = () => {
   };
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <ScrollView showsVerticalScrollIndicator={false}>
         <StatusBar backgroundColor={Colors.appBgColor} />
         <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
@@ -256,7 +262,7 @@ const Login = () => {
           </TouchableOpacity>
         </View>
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 

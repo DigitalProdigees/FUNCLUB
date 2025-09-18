@@ -6,6 +6,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React, {useEffect, useState} from 'react';
 import gStyle from '../styles';
@@ -43,7 +44,7 @@ const EventDetails = () => {
   }, [route]);
 
   return (
-    <View style={gStyle.container}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <Header
         back={true}
         title={eventName || 'Event Name'}
@@ -254,7 +255,7 @@ const EventDetails = () => {
           <View style={{width: Metrix.VerticalSize(60)}} />
         </View>
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 

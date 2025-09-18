@@ -5,7 +5,9 @@ import { Colors, Metrix, NavigationService } from '../../config';
 import { fonts, passwordValidityCheck, ToastError, ToastSuccess } from '../../config/Constants';
 import { AuthScreensTitle, Button, Header, TextField } from '../../components';
 import Toast from 'react-native-toast-message';
-import { CRYPTO_JS_DECRYPION_KEY } from '../../../env';
+// import { CRYPTO_JS_DECRYPION_KEY } from '../../../env';
+// Mock encryption key for frontend testing
+const CRYPTO_JS_DECRYPION_KEY = 'mock-encryption-key-for-frontend-testing';
 import CryptoJS from 'crypto-js';
 import { useDispatch } from 'react-redux';
 import { AuthMiddleware } from '../../redux/Middlewares';

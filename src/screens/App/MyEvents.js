@@ -1,4 +1,4 @@
-import {FlatList, TouchableOpacity, StyleSheet, Text, View} from 'react-native';
+import {FlatList, TouchableOpacity, StyleSheet, Text, View, SafeAreaView} from 'react-native';
 import React from 'react';
 import gStyle from '../styles';
 import {DottedCard, Header} from '../../components';
@@ -70,7 +70,7 @@ const MyEvents = () => {
   );
 
   return (
-    <View style={gStyle.container}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <Header back={true} title={'My Events'} />
       <FlatList
         contentContainerStyle={{
@@ -94,7 +94,7 @@ const MyEvents = () => {
           </Text>
         }
       />
-    </View>
+    </SafeAreaView>
   );
 };
 
