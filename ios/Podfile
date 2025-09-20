@@ -1,5 +1,7 @@
 # Resolve react_native_pods.rb with node to allow for hoisting
-platform :ios, '13.0'
+platform :ios, '15.0'
+
+use_modular_headers!
 
 require Pod::Executable.execute_command('node', ['-p',
   'require.resolve(
