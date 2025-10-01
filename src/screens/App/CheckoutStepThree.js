@@ -1,8 +1,8 @@
 /* eslint-disable prettier/prettier */
-import {StyleSheet, Text, TouchableOpacity, View} from 'react-native';
+import {StyleSheet, Text, TouchableOpacity, View, SafeAreaView} from 'react-native';
 import React, {useState} from 'react';
 import gStyle from '../styles';
-import {Header, TextField} from '../../components';
+import {TextField} from '../../components';
 import {Colors, Metrix, NavigationService, Icons} from '../../config';
 import {fonts} from '../../config/Constants';
 
@@ -14,8 +14,32 @@ const CheckoutStepThree = () => {
   const [saveCard, setSaveCard] = useState(false);
 
   return (
-    <View style={gStyle.container}>
-      <Header back={true} title={'Checkout'} />
+    <SafeAreaView style={gStyle.safeAreaContainer}>
+      {/* Custom Header with centered title */}
+      <View style={styles.header}>
+        <TouchableOpacity
+          activeOpacity={0.7}
+          onPress={() => NavigationService.goBack()}
+          hitSlop={{top: 10, bottom: 10, left: 10, right: 10}}
+          style={{
+            position: 'absolute',
+            left: Metrix.HorizontalSize(20),
+            zIndex: 10,
+            padding: 5,
+          }}>
+          <View style={gStyle.shadowContainer}>
+            <Icons.Entypo
+              name={'chevron-thin-left'}
+              size={Metrix.customFontSize(14)}
+              color={Colors.black}
+            />
+          </View>
+        </TouchableOpacity>
+        <View>
+          <Text style={styles.headerTitle}>Checkout</Text>
+        </View>
+      </View>
+
       {/* Progress bar: step 3 of 4 */}
       <View
         style={{
@@ -174,13 +198,26 @@ const CheckoutStepThree = () => {
           </TouchableOpacity>
         </View>
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 
 export default CheckoutStepThree;
 
 const styles = StyleSheet.create({
+  header: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: Metrix.VerticalSize(16),
+    marginBottom: 20,
+    position: 'relative',
+  },
+  headerTitle: {
+    fontFamily: fonts.Medium,
+    fontSize: Metrix.customFontSize(24),
+    color: Colors.primary,
+  },
   label: {
     color: Colors.white,
     fontFamily: fonts.Medium,

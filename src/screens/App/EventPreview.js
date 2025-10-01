@@ -8,6 +8,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React, {useEffect, useState} from 'react';
 import gStyle from '../styles';
@@ -18,6 +19,7 @@ import {useRoute} from '@react-navigation/native';
 
 const EventPreview = () => {
   const route = useRoute();
+  const [eventData, setEventData] = useState(null);
 
   const [eventName, setEventName] = useState('');
   const [description, setDescription] = useState('');
@@ -32,38 +34,61 @@ const EventPreview = () => {
 
   useEffect(() => {
     const e = route?.params?.event;
+    console.log('EventPreview received event data:', e);
     if (e) {
+      setEventData(e); // Store the full event data
       setEventName(e?.name || '');
       setDescription(e?.description || '');
-      setVenue(e?.venue || '');
-      setDate(e?.date || '');
-      setTime(e?.time || '');
-      setEventType(e?.type || '');
-      setTicketPrice(String(e?.price ?? '66'));
-      setImageUrl(e?.image || imageUrl);
+      setVenue(e?.location || e?.venue || '');
+      setDate(e?.startDate || e?.date || '');
+      setTime(e?.startTime || e?.time || '');
+      setEventType(e?.eventType || e?.type || '');
+      setTicketPrice(String(e?.ticketPrice || e?.price || '66'));
+      setImageUrl(e?.imageUrl || e?.image || imageUrl);
+    } else {
+      console.log('No event data received in EventPreview');
     }
   }, [route]);
+  
+  const handleEditPress = () => {
+    console.log('Edit icon clicked!');
+    console.log('EventData state:', eventData);
+    console.log('Route params:', route?.params);
+    
+    // Use eventData from state, or fallback to route params
+    const dataToEdit = eventData || route?.params?.event;
+    
+    if (dataToEdit) {
+      console.log('Edit icon pressed in EventPreview, navigating to AddNewEvent with data:', dataToEdit);
+      NavigationService.navigate('AddNewEvent', {
+        editMode: true,
+        eventData: dataToEdit,
+      });
+    } else {
+      console.log('No event data available to edit!');
+    }
+  };
 
   return (
-    <View style={gStyle.container}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <Header
         back={true}
         title={eventName || 'Event Name'}
         right={
           <TouchableOpacity
-            onPress={() => {}}
+            onPress={handleEditPress}
             style={{
               justifyContent: 'center',
               alignItems: 'center',
               height: Metrix.VerticalSize(35),
               width: Metrix.VerticalSize(35),
               borderRadius: 30,
-              backgroundColor: Colors.appBgColor,
+              backgroundColor: Colors.primary,
             }}>
             <Icons.FontAwesome
               name={'pencil-square-o'}
               size={Metrix.customFontSize(20)}
-              color={Colors.appBgColor}
+              color={Colors.white}
             />
           </TouchableOpacity>
         }
@@ -268,7 +293,7 @@ const EventPreview = () => {
           </View>
         </TouchableOpacity>
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 

@@ -6,4 +6,5 @@ import NavigationService from './NavigationService';
 import Metrix from './Metrix';
 import {Icons} from './Icons';
 import AppData from './AppData';
-export {ApiCaller, AppData, Images, Constants,  Colors, NavigationService, Metrix, Icons};
+import {auth, db} from './firebase';
+export {ApiCaller, AppData, Images, Constants, Colors, NavigationService, Metrix, Icons, auth, db};

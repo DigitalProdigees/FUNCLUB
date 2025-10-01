@@ -9,6 +9,7 @@ import {
   StatusBar,
   Image,
   ScrollView,
+  SafeAreaView,
 } from 'react-native';
 import React from 'react';
 import gStyle from '../styles';
@@ -18,7 +19,7 @@ import {AuthScreensTitle, Button} from '../../components';
 
 const GetStarted = () => {
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaImgBg}>
       <StatusBar backgroundColor={'transparent'} translucent={true} />
       <ScrollView showsVerticalScrollIndicator={false}>
         <Image
@@ -68,7 +69,7 @@ const GetStarted = () => {
           </View>
         </View>
       </ScrollView>
-    </View>
+    </SafeAreaView>
   );
 };
 

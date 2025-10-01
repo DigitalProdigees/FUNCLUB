@@ -5,6 +5,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React from 'react';
 import gStyle from '../styles';
@@ -36,13 +37,22 @@ const Row = ({title, onPress}) => (
 
 const SettingsV2 = () => {
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => NavigationService.openDrawer()}>
-            <Icons.FontAwesome
-              name={'bars'}
-              size={Metrix.customFontSize(22)}
+          <TouchableOpacity 
+            activeOpacity={0.7}
+            onPress={() => NavigationService.goBack()}
+            hitSlop={{top: 10, bottom: 10, left: 10, right: 10}}
+            style={{
+              position: 'absolute',
+              left: 0,
+              zIndex: 10,
+              padding: 5,
+            }}>
+            <Icons.Ionicons
+              name={'arrow-back'}
+              size={Metrix.customFontSize(24)}
               color={Colors.white}
             />
           </TouchableOpacity>
@@ -64,7 +74,7 @@ const SettingsV2 = () => {
           <Row title={'About Funclub'} onPress={() => {}} />
         </ScrollView>
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 
@@ -76,9 +86,10 @@ const styles = StyleSheet.create({
   },
   header: {
     flexDirection: 'row',
-    justifyContent: 'space-between',
+    justifyContent: 'center',
     alignItems: 'center',
-    marginTop: Metrix.VerticalSize(23),
+    marginTop: Metrix.VerticalSize(16),
+    position: 'relative',
   },
   titleText: {
     fontFamily: fonts.Medium,

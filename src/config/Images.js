@@ -97,4 +97,6 @@ export default Images = {
   uploadbw: require('../assets/uploadbw.png'),
   userbw: require('../assets/userbw.png'),
   selected: require('../assets/selected.png'),
+  eyeVisible: require('../assets/V1.png'),
+  eyeHidden: require('../assets/H1.png'),
 };

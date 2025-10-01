@@ -1,4 +1,4 @@
-import { Button, FlatList, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Button, FlatList, StyleSheet, Text, TouchableOpacity, View, SafeAreaView } from 'react-native';
 import React from 'react';
 import { Colors, Icons, Metrix, NavigationService } from '../../config';
 import gStyle from '../styles';
@@ -26,22 +26,33 @@ const profileData = [
 
 const Settings = () => {
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <View style={{ paddingHorizontal: Metrix.HorizontalSize(20) }}>
         <View
           style={{
             flexDirection: 'row',
-            justifyContent: 'space-between',
+            justifyContent: 'center',
             alignItems: 'center',
-            marginTop: Metrix.VerticalSize(40),
+            marginTop: Metrix.VerticalSize(16),
+            position: 'relative',
           }}>
-          <TouchableOpacity onPress={()=>NavigationService.openDrawer()}>
+          <TouchableOpacity 
+            onPress={()=>NavigationService.openDrawer()}
+            style={{
+              position: 'absolute',
+              left: 0,
+              zIndex: 1,
+            }}>
             <Icons.FontAwesome name={'bars'} size={Metrix.customFontSize(22)} color={Colors.white} />
           </TouchableOpacity>
           <View>
             <Text style={styles.titleText}>Settings</Text>
           </View>
-          <TouchableOpacity>
+          <TouchableOpacity
+            style={{
+              position: 'absolute',
+              right: 0,
+            }}>
             <Icons.FontAwesome name={'bell'} size={Metrix.customFontSize(22)} color={Colors.white} />
           </TouchableOpacity>
         </View>
@@ -53,7 +64,7 @@ const Settings = () => {
         </View>
 
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 

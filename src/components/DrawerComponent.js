@@ -18,6 +18,7 @@ import {
   Images,
   Metrix,
   NavigationService,
+  auth,
 } from '../config';
 import {fonts} from '../config/Constants';
 import globalStyling from '../screens/styles';
@@ -25,6 +26,9 @@ import BottomTabs from './BottomTabs';
 import {useDrawerStatus} from '@react-navigation/drawer';
 import {Button, RowCard} from '.';
 import {AuthAction} from '../redux/Actions';
+import {signOut} from 'firebase/auth';
+import Toast from 'react-native-toast-message';
+import {ToastSuccess} from '../config/Constants';
 
 const Drawer = createDrawerNavigator();
 
@@ -56,9 +60,24 @@ const CustomDrawer = ({}) => {
   const dispatch = useDispatch();
   const user = useSelector(state => state?.AuthReducer?.user);
 
-  const logout = () => {
-    dispatch(AuthAction.ClearRedux());
-    NavigationService.resetStack('AuthStack');
+  const logout = async () => {
+    try {
+      // Sign out from Firebase
+      await signOut(auth);
+      
+      // Clear Redux state
+      dispatch(AuthAction.ClearRedux());
+      
+      // Show success message
+      Toast.show(ToastSuccess('Logged out successfully'));
+      
+      // Navigate to Auth stack
+      NavigationService.resetStack('AuthStack');
+    } catch (error) {
+      // Even if Firebase logout fails, clear Redux and navigate
+      dispatch(AuthAction.ClearRedux());
+      NavigationService.resetStack('AuthStack');
+    }
   };
 
   return (
@@ -69,7 +88,7 @@ const CustomDrawer = ({}) => {
           style={{
             position: 'absolute',
             zIndex: 1000,
-            right: -20,
+            right: -10,
             top: 80,
             justifyContent: 'center',
             alignItems: 'center',

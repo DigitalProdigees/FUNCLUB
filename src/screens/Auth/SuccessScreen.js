@@ -1,5 +1,5 @@
 /* eslint-disable prettier/prettier */
-import {StyleSheet, Text, View} from 'react-native';
+import {StyleSheet, Text, View, SafeAreaView} from 'react-native';
 import React from 'react';
 import gStyle from '../styles';
 import {AuthScreensTitle, Header} from '../../components';
@@ -11,11 +11,11 @@ const SuccessScreen = ({route}) => {
   }, 2000);
   const {data} = route?.params;
   return (
-    <View style={gStyle.container}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <View style={styles.wrapperContainer}>
         <AuthScreensTitle {...data} />
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 

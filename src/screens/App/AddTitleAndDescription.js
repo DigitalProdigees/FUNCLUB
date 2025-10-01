@@ -10,6 +10,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React, {useState} from 'react';
 import {Colors, Icons, Metrix, NavigationService} from '../../config';
@@ -45,9 +46,11 @@ const AddTitleAndDescription = () => {
     </TouchableOpacity>
   );
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaImgBg}>
       <Header back={true} title={'Add New Post'} right={<BellIcon />} />
-      <ScrollView showsVerticalScrollIndicator={false}>
+      <ScrollView 
+        showsVerticalScrollIndicator={false}
+        contentContainerStyle={{paddingBottom: Metrix.VerticalSize(30)}}>
         <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
           <View style={{marginVertical: Metrix.VerticalSize(0)}}>
             <PostCard />
@@ -108,21 +111,14 @@ const AddTitleAndDescription = () => {
                 placeholder={'Business, coach, finance, money, power'}
               />
             </View>
+
+            <View style={{marginTop: Metrix.VerticalSize(30)}}>
+              <Button buttonText={'Publish Post'} onPress={() => {}} />
+            </View>
           </View>
         </View>
       </ScrollView>
-      <View
-        style={{
-          paddingHorizontal: Metrix.HorizontalSize(20),
-          position: 'absolute',
-          bottom: Metrix.VerticalSize(30),
-          width: '100%',
-          zIndex: 10,
-          marginTop: Metrix.VerticalSize(30),
-        }}>
-        <Button buttonText={'Publish Post'} onPress={() => {}} />
-      </View>
-    </View>
+    </SafeAreaView>
   );
 };
 

@@ -8,6 +8,7 @@ import {
   Image,
   Platform,
   StatusBar,
+  SafeAreaView,
 } from 'react-native';
 import React, {useState} from 'react';
 import gStyle from '../styles';
@@ -42,7 +43,7 @@ const ForgotPassword = () => {
   };
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaImgBg}>
       <StatusBar backgroundColor={Colors.appBgColor} />
       <Header back={true} />
 
@@ -85,7 +86,7 @@ const ForgotPassword = () => {
           </View>
         </View>
       </ScrollView>
-    </View>
+    </SafeAreaView>
   );
 };
 

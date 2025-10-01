@@ -49,6 +49,7 @@ const SignUp = () => {
   const [isCheckedPrivacyPolicy, setIsCheckedPrivacyPolicy] = useState(false);
   const [isCheckedTermsAndCondition, setIsCheckedTermsAndConditions] =
     useState(false);
+  const [showPassword, setShowPassword] = useState(false);
 
   const dispatch = useDispatch();
 
@@ -91,17 +92,32 @@ const SignUp = () => {
         },
       });
     }
-    const payload = {
-      email_address: email,
-      username,
-      password: CryptoJS.AES.encrypt(
-        password,
-        CRYPTO_JS_DECRYPION_KEY,
-      ).toString(),
-      name,
-      role_id: 1,
-    };
-    dispatch(AuthMiddleware.Signup(payload));
+    
+    // ============ COMMENTED OUT: OLD API SIGNUP LOGIC ============
+    // const payload = {
+    //   email_address: email,
+    //   username,
+    //   password: CryptoJS.AES.encrypt(
+    //     password,
+    //     CRYPTO_JS_DECRYPION_KEY,
+    //   ).toString(),
+    //   name,
+    //   role_id: 1,
+    // };
+    // dispatch(AuthMiddleware.Signup(payload));
+    // ============ END OF COMMENTED OLD LOGIC ============
+
+    // ============ NEW: FIREBASE SIGNUP LOGIC ============
+    // Navigate to Verification screen with credentials
+    // Account will be created there using Firebase
+    Toast.show(ToastInfo('Redirecting to create account...'));
+    NavigationService.navigate('Verification', {
+      email: email.toLowerCase(),
+      password: password,
+      username: username,
+      name: name,
+      type: 'Signup',
+    });
   };
 
   return (
@@ -167,12 +183,29 @@ const SignUp = () => {
               <Text style={{color: Colors.primary, fontFamily: fonts.Light}}>
                 Password
               </Text>
-              <TextField
-                value={password}
-                onChangeText={text => setPassword(text)}
-                placeholder={'***********'}
-                style={{marginTop: Metrix.VerticalSize(10)}}
-              />
+              <View style={{position: 'relative'}}>
+                <TextField
+                  value={password}
+                  secureTextEntry={!showPassword}
+                  onChangeText={text => setPassword(text)}
+                  placeholder={'***********'}
+                  style={{marginTop: Metrix.VerticalSize(10), paddingRight: 50}}
+                />
+                <TouchableOpacity
+                  onPress={() => setShowPassword(!showPassword)}
+                  style={{
+                    position: 'absolute',
+                    right: 15,
+                    top: Metrix.VerticalSize(27),
+                    zIndex: 10,
+                  }}>
+                  <Image
+                    source={showPassword ? Images.eyeVisible : Images.eyeHidden}
+                    style={{width: 24, height: 24}}
+                    resizeMode="contain"
+                  />
+                </TouchableOpacity>
+              </View>
             </View>
 
             <View style={{marginTop: Metrix.VerticalSize(10)}}>
@@ -235,6 +268,7 @@ const SignUp = () => {
             <View style={{marginVertical: Metrix.VerticalSize(30)}}>
               <Button buttonText={'Create Account'} onPress={signUp} />
             </View>
+            
             <View style={{marginBottom: -20}}>
               <SocialLoginBtns />
             </View>

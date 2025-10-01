@@ -17,6 +17,7 @@ import {useRoute} from '@react-navigation/native';
 
 const EventDetails = () => {
   const route = useRoute();
+  const [eventData, setEventData] = useState(null);
 
   const [eventName, setEventName] = useState('');
   const [description, setDescription] = useState('');
@@ -24,24 +25,66 @@ const EventDetails = () => {
   const [date, setDate] = useState('');
   const [time, setTime] = useState('');
   const [eventType, setEventType] = useState('');
-  const [ticketPrice, setTicketPrice] = useState('66');
+  const [category, setCategory] = useState('');
+  const [timeZone, setTimeZone] = useState('');
+  const [ticketPrice, setTicketPrice] = useState('0');
   const [imageUrl, setImageUrl] = useState(
     'https://loremflickr.com/cache/resized/65535_53788209569_a2eb2a2e34_320_240_nofilter.jpg',
   );
 
   useEffect(() => {
     const e = route?.params?.event;
+    console.log('Event received in EventDetails:', e);
     if (e) {
+      setEventData(e); // Store the full event data for editing
       setEventName(e?.name || '');
       setDescription(e?.description || '');
-      setVanue(e?.venue || '');
-      setDate(e?.date || '');
-      setTime(e?.time || '');
-      setEventType(e?.type || '');
-      setTicketPrice(String(e?.price ?? '66'));
-      setImageUrl(e?.image || imageUrl);
+      setVanue(e?.location || ''); // location from database
+      setCategory(e?.category || '');
+      setTimeZone(e?.timeZone || '');
+      // Combine start and end dates
+      const dateString = e?.startDate && e?.endDate 
+        ? `${e.startDate} - ${e.endDate}` 
+        : (e?.startDate || '');
+      setDate(dateString);
+      // Combine start and end times
+      const timeString = e?.startTime && e?.endTime 
+        ? `${e.startTime} - ${e.endTime}` 
+        : (e?.startTime || '');
+      setTime(timeString);
+      setEventType(e?.eventType || '');
+      setTicketPrice(String(e?.ticketPrice || '0'));
+      // Use imageUrl if available (though we're not storing it)
+      if (e?.imageUrl) {
+        setImageUrl(e.imageUrl);
+      }
     }
   }, [route]);
+  
+  const handleEditPress = () => {
+    console.log('Edit icon clicked in EventDetails!');
+    console.log('EventData state:', eventData);
+    console.log('EventData.id:', eventData?.id);
+    
+    // Use eventData from state, or fallback to route params
+    const dataToEdit = eventData || route?.params?.event;
+    
+    if (dataToEdit) {
+      console.log('Navigating to AddNewEvent with data:', dataToEdit);
+      console.log('Event ID being passed:', dataToEdit.id);
+      
+      if (!dataToEdit.id) {
+        console.error('WARNING: Event ID is missing! Update will fail.');
+      }
+      
+      NavigationService.navigate('AddNewEvent', {
+        editMode: true,
+        eventData: dataToEdit,
+      });
+    } else {
+      console.log('No event data available to edit!');
+    }
+  };
 
   return (
     <SafeAreaView style={gStyle.safeAreaContainer}>
@@ -50,7 +93,8 @@ const EventDetails = () => {
         title={eventName || 'Event Name'}
         right={
           <TouchableOpacity
-            onPress={() => {}}
+            onPress={handleEditPress}
+            activeOpacity={0.7}
             style={{
               height: Metrix.VerticalSize(36),
               width: Metrix.VerticalSize(36),
@@ -172,6 +216,42 @@ const EventDetails = () => {
               value={eventType}
               onChangeText={text => setEventType(text)}
               placeholder={'Private'}
+              style={{
+                marginTop: Metrix.VerticalSize(10),
+                borderColor: Colors.lighGray,
+                borderWidth: 1,
+                backgroundColor: 'transparent',
+                borderStyle: 'dashed',
+              }}
+            />
+          </View>
+
+          <View style={{marginTop: Metrix.VerticalSize(20)}}>
+            <Text style={{color: Colors.white, fontFamily: fonts.Light}}>
+              Category
+            </Text>
+            <TextField
+              value={category}
+              onChangeText={text => setCategory(text)}
+              placeholder={'Concerts'}
+              style={{
+                marginTop: Metrix.VerticalSize(10),
+                borderColor: Colors.lighGray,
+                borderWidth: 1,
+                backgroundColor: 'transparent',
+                borderStyle: 'dashed',
+              }}
+            />
+          </View>
+
+          <View style={{marginTop: Metrix.VerticalSize(20)}}>
+            <Text style={{color: Colors.white, fontFamily: fonts.Light}}>
+              Time Zone
+            </Text>
+            <TextField
+              value={timeZone}
+              onChangeText={text => setTimeZone(text)}
+              placeholder={'GMT-05:00 (Eastern Time)'}
               style={{
                 marginTop: Metrix.VerticalSize(10),
                 borderColor: Colors.lighGray,

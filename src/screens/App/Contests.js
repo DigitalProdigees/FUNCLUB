@@ -5,6 +5,7 @@ import {
   Text,
   TouchableOpacity,
   View,
+  SafeAreaView,
 } from 'react-native';
 import React from 'react';
 import {Colors, Icons, Metrix, NavigationService} from '../../config';
@@ -58,9 +59,9 @@ const PreviousContestCard = () => {
 
 const ContestCard = () => {
   return (
-    <View style={{marginVertical: Metrix.VerticalSize(10)}}>
+    <View style={{marginVertical: Metrix.VerticalSize(-10)}}>
       <DottedCard
-        cardStyle={{borderColor: Colors.primary}}
+        cardStyle={{borderColor: Colors.primary, marginBottom: Metrix.VerticalSize(35)}}
         onPress={() => NavigationService.navigate('ContestEntryForm')}
         children={
           <View style={{}}>
@@ -144,14 +145,14 @@ const Contests = () => {
   );
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
         <View
           style={{
             flexDirection: 'row',
             justifyContent: 'space-between',
             alignItems: 'center',
-            marginTop: Metrix.VerticalSize(40),
+            marginTop: 20,
           }}>
           <TouchableOpacity onPress={() => NavigationService.openDrawer()}>
             <Icons.FontAwesome
@@ -176,7 +177,7 @@ const Contests = () => {
       <FlatList
         contentContainerStyle={{
           paddingHorizontal: Metrix.HorizontalSize(20),
-          paddingBottom: Metrix.VerticalSize(100),
+          paddingBottom: Metrix.VerticalSize(20),
         }}
         ListHeaderComponent={renderHeader}
         data={[1, 2, 3, 4, 5]}
@@ -194,7 +195,7 @@ const Contests = () => {
           </Text>
         }
       />
-    </View>
+    </SafeAreaView>
   );
 };
 

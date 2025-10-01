@@ -1,4 +1,4 @@
-import { View, Text, StyleSheet, ScrollView, StatusBar } from 'react-native'
+import { View, Text, StyleSheet, ScrollView, StatusBar, SafeAreaView } from 'react-native'
 import React, { useState } from 'react';
 import gStyle from '../styles';
 import { Colors, Metrix, NavigationService } from '../../config';
@@ -71,7 +71,7 @@ const SetNewPassword = () => {
   }
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaImgBg}>
       <StatusBar backgroundColor={'transparent'} translucent={true} />
       <Header back={true}  onBackPress={() => NavigationService.resetStack('AuthStack')} />
       {!passwordValidityCheck(password1) && <Toast config={toastConfig} />}
@@ -111,8 +111,7 @@ const SetNewPassword = () => {
           </View>
         </View>
       </ScrollView>
-
-    </View>
+  </SafeAreaView>
   )
 }
 

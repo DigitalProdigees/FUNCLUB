@@ -8,6 +8,7 @@ import {
   View,
   Image,
   StatusBar,
+  SafeAreaView,
 } from 'react-native';
 import React from 'react';
 import {Colors, Icons, Images, Metrix, NavigationService} from '../../config';
@@ -35,7 +36,7 @@ const AddNewPost = () => {
   );
 
   return (
-    <View style={gStyle.imgBg}>
+    <SafeAreaView style={gStyle.safeAreaContainer}>
       <StatusBar backgroundColor={Colors.appBgColor} />
       <Header back={true} title={'Add New Post'} right={<BellIcon />} />
       <ScrollView showsVerticalScrollIndicator={false}>
@@ -97,7 +98,7 @@ const AddNewPost = () => {
           onPress={() => NavigationService.navigate('AddTitleAndDesciption')}
         />
       </View>
-    </View>
+    </SafeAreaView>
   );
 };
 

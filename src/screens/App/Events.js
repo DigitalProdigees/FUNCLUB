@@ -78,7 +78,7 @@ const Events = () => {
           style={{
             flexDirection: 'row',
             alignItems: 'center',
-            marginTop: Metrix.VerticalSize(23),
+            marginTop: 20,
           }}>
           <TouchableOpacity onPress={() => NavigationService.openDrawer()}>
             <Icons.FontAwesome

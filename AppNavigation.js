@@ -145,7 +145,6 @@ class AppNavigation extends React.Component {
             initialRouteName={!user ? 'AuthStack' : 'UserStack'}>
             <Stack.Screen name="AuthStack" component={AuthStack} />
             <Stack.Screen name="UserStack" component={UserStack} />
-            <Stack.Screen name="Login" component={Login} />
           </Stack.Navigator>
         </NavigationContainer>
         {loading && (

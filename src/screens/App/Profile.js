@@ -44,7 +44,7 @@ const Profile = () => {
             flexDirection: 'row',
             justifyContent: 'space-between',
             alignItems: 'center',
-            marginTop: Metrix.VerticalSize(20),
+            marginTop: 20
           }}>
           <TouchableOpacity onPress={() => NavigationService.openDrawer()}>
             <Icons.FontAwesome
