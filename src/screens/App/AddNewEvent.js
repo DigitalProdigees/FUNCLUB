@@ -340,7 +340,7 @@ const AddNewEvent = () => {
         console.log('Database path: events/' + eventId);
         console.log('Updated data:', JSON.stringify(eventData, null, 2));
         
-        const eventRef = ref(db, `events/${eventId}`);
+        const eventRef = ref(db, `Events/${user.uid}/${eventId}`);
         await update(eventRef, {
           ...eventData,
           updatedAt: new Date().toISOString(),
@@ -364,14 +364,27 @@ const AddNewEvent = () => {
         console.log('Creating new event...');
         console.log('Event data:', JSON.stringify(eventData, null, 2));
         
-        const eventsRef = ref(db, 'events');
-        const newEventRef = push(eventsRef);
-        await set(newEventRef, {
+        // Save to user's events
+        const userEventsRef = ref(db, `Events/${user.uid}`);
+        const newUserEventRef = push(userEventsRef);
+        await set(newUserEventRef, {
           ...eventData,
           createdAt: new Date().toISOString(),
         });
         
-        console.log('Event created with ID:', newEventRef.key);
+        console.log('Event created with ID:', newUserEventRef.key);
+        
+        // Also save to global events node for public viewing
+        const globalEventsRef = ref(db, 'AllEvents');
+        const globalEventData = {
+          ...eventData,
+          eventId: newUserEventRef.key, // Store reference to original event
+          originalUserId: user.uid, // Store original creator's UID
+          createdAt: new Date().toISOString(),
+        };
+        const newGlobalEventRef = push(globalEventsRef, globalEventData);
+        
+        console.log('Event also saved to global events with ID:', newGlobalEventRef.key);
         
         // Show success message
         Toast.show({

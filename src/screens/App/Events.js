@@ -7,19 +7,34 @@ import {
   TouchableOpacity,
   View,
   SafeAreaView,
+  ActivityIndicator,
 } from 'react-native';
-import React, {useState} from 'react';
-import {Colors, Icons, Images, Metrix, NavigationService} from '../../config';
+import React, {useState, useEffect} from 'react';
+import {Colors, Icons, Images, Metrix, NavigationService, db} from '../../config';
 import gStyle from '../styles';
 import {fonts} from '../../config/Constants';
 import {CustomModal, DottedCard, EventFilterModal} from '../../components';
+import {ref, get, onValue, off} from 'firebase/database';
+import {useSelector} from 'react-redux';
+import {useFocusEffect} from '@react-navigation/native';
 
-const ContestCard = () => {
+const ContestCard = ({event}) => {
+  if (!event) return null;
+
+  const handleCardPress = () => {
+    NavigationService.navigate('EventPreview', {event});
+  };
+
+  const handleBookPress = () => {
+    // Handle booking logic
+    console.log('Book event:', event.name);
+  };
+
   return (
     <TouchableOpacity style={{marginVertical: Metrix.VerticalSize(10)}}>
       <DottedCard
         cardStyle={{borderColor: Colors.primary}}
-        onPress={() => NavigationService.navigate('EventPreview')}
+        onPress={handleCardPress}
         children={
           <View style={{}}>
             <View
@@ -29,17 +44,18 @@ const ContestCard = () => {
                 justifyContent: 'space-between',
                 alignItems: 'center',
               }}>
-              <View>
+              <View style={{flex: 1, marginRight: Metrix.HorizontalSize(10)}}>
                 <Text style={{color: Colors.white, fontFamily: fonts.Medium}}>
-                  Event Name
+                  {event.name || 'Event Name'}
                 </Text>
                 <Text style={{color: Colors.lighGray, fontFamily: fonts.Light}}>
-                  LA, California {'    '} 15 Oct, 2023
+                  {event.location || 'Location'} {'    '} {event.startDate || 'Date'}
                 </Text>
+               
               </View>
 
               <TouchableOpacity
-                onPress={() => {}}
+                onPress={handleBookPress}
                 style={{
                   justifyContent: 'center',
                   alignItems: 'center',
@@ -65,11 +81,124 @@ const ContestCard = () => {
 const Events = () => {
   const [showMapView, setShowMapView] = useState(false);
   const [showModalOpen, setShowModalOpen] = useState(false);
+  const [availableEvents, setAvailableEvents] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const user = useSelector(state => state?.AuthReducer?.user);
 
   const toggleMapView = () => setShowMapView(!showMapView);
 
   const openModal = () => setShowModalOpen(true);
   const closeModal = () => setShowModalOpen(false);
+
+  // Fetch available events from global AllEvents node
+  const fetchAvailableEvents = async () => {
+    if (!user?.uid) {
+      setLoading(false);
+      return;
+    }
+
+    try {
+      setLoading(true);
+      console.log('Fetching available events...');
+      
+      // Query global events
+      const allEventsRef = ref(db, 'AllEvents');
+      
+      const snapshot = await get(allEventsRef);
+      const fetchedEvents = [];
+      
+      if (snapshot.exists()) {
+        const data = snapshot.val();
+        console.log('All events data:', data);
+        
+        // Convert object to array and filter out current user's events
+        Object.keys(data).forEach((key) => {
+          const event = {
+            id: key,
+            ...data[key]
+          };
+          
+          // Exclude current user's own events
+          if (event.originalUserId !== user.uid) {
+            fetchedEvents.push(event);
+          }
+        });
+        
+        // Sort by createdAt descending (newest first)
+        fetchedEvents.sort((a, b) => {
+          const dateA = new Date(a.createdAt || 0);
+          const dateB = new Date(b.createdAt || 0);
+          return dateB - dateA;
+        });
+        
+        console.log('Available events (excluding user\'s own):', fetchedEvents.length);
+      } else {
+        console.log('No events found');
+      }
+      
+      setAvailableEvents(fetchedEvents);
+    } catch (error) {
+      console.error('Error fetching available events:', error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  // Set up real-time listener
+  useEffect(() => {
+    if (!user?.uid) {
+      setAvailableEvents([]);
+      setLoading(false);
+      return;
+    }
+
+    const allEventsRef = ref(db, 'AllEvents');
+    
+    const unsubscribe = onValue(allEventsRef, (snapshot) => {
+      const fetchedEvents = [];
+      
+      if (snapshot.exists()) {
+        const data = snapshot.val();
+        
+        Object.keys(data).forEach((key) => {
+          const event = {
+            id: key,
+            ...data[key]
+          };
+          
+          // Exclude current user's own events
+          if (event.originalUserId !== user.uid) {
+            fetchedEvents.push(event);
+          }
+        });
+        
+        // Sort by createdAt descending (newest first)
+        fetchedEvents.sort((a, b) => {
+          const dateA = new Date(a.createdAt || 0);
+          const dateB = new Date(b.createdAt || 0);
+          return dateB - dateA;
+        });
+      }
+      
+      setAvailableEvents(fetchedEvents);
+      setLoading(false);
+    }, (error) => {
+      console.error('Real-time listener error:', error);
+      setAvailableEvents([]);
+      setLoading(false);
+    });
+
+    return () => {
+      off(allEventsRef, 'value', unsubscribe);
+    };
+  }, [user?.uid]);
+
+  // Fetch events when screen comes into focus
+  useFocusEffect(
+    React.useCallback(() => {
+      fetchAvailableEvents();
+    }, [user?.uid])
+  );
 
   return (
     <SafeAreaView style={gStyle.safeAreaContainer}>
@@ -151,23 +280,43 @@ const Events = () => {
           </View>
 
           {!showMapView && (
-            <FlatList
-              style={{marginTop: Metrix.VerticalSize(10)}}
-              data={[1, 2, 3, 4, 5]}
-              showsVerticalScrollIndicator={false}
-              renderItem={({item, index}) => <ContestCard data={item} />}
-              keyExtractor={item => item?.toString()}
-              ListEmptyComponent={
-                <Text
-                  style={{
-                    fontFamily: fonts.Bold,
-                    color: Colors.white,
-                    fontSize: Metrix.customFontSize(22),
-                  }}>
-                  No Data Found
-                </Text>
-              }
-            />
+            loading ? (
+              <View style={styles.loadingContainer}>
+                <ActivityIndicator size="large" color={Colors.primary} />
+                <Text style={styles.loadingText}>Loading events...</Text>
+              </View>
+            ) : (
+              <FlatList
+                style={{marginTop: Metrix.VerticalSize(10)}}
+                data={availableEvents}
+                showsVerticalScrollIndicator={false}
+                renderItem={({item, index}) => <ContestCard event={item} />}
+                keyExtractor={item => item?.id?.toString()}
+                ListEmptyComponent={
+                  <View style={{justifyContent: 'center', alignItems: 'center', marginTop: 50}}>
+                    <Text
+                      style={{
+                        fontFamily: fonts.Bold,
+                        color: Colors.white,
+                        fontSize: Metrix.customFontSize(22),
+                        textAlign: 'center',
+                      }}>
+                      No Events Available
+                    </Text>
+                    <Text
+                      style={{
+                        fontFamily: fonts.Light,
+                        color: Colors.lighGray,
+                        fontSize: Metrix.customFontSize(14),
+                        textAlign: 'center',
+                        marginTop: 10,
+                      }}>
+                      Check back later for new events!
+                    </Text>
+                  </View>
+                }
+              />
+            )
           )}
         </View>
       </View>
@@ -202,6 +351,19 @@ const styles = StyleSheet.create({
     fontFamily: fonts.Medium,
     fontSize: Metrix.customFontSize(20),
     color: Colors.primary,
+    textAlign: 'center',
+  },
+  loadingContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingVertical: Metrix.VerticalSize(100),
+  },
+  loadingText: {
+    fontFamily: fonts.Medium,
+    fontSize: Metrix.customFontSize(16),
+    color: Colors.white,
+    marginTop: Metrix.VerticalSize(20),
     textAlign: 'center',
   },
 });

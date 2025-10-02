@@ -7,10 +7,14 @@ import {
   View,
   SafeAreaView,
 } from 'react-native';
-import React from 'react';
+import React, {useState, useEffect} from 'react';
 import gStyle from '../styles';
-import {Colors, Metrix, NavigationService, Icons} from '../../config';
+import {Colors, Metrix, NavigationService, Icons, db} from '../../config';
 import {fonts} from '../../config/Constants';
+import {useRoute} from '@react-navigation/native';
+import {useSelector} from 'react-redux';
+import {ref, push, set} from 'firebase/database';
+import Toast from 'react-native-toast-message';
 
 const DashedBox = ({label, value}) => (
   <View style={{width: '48%', marginVertical: Metrix.VerticalSize(10)}}>
@@ -34,6 +38,90 @@ const DashedBox = ({label, value}) => (
 );
 
 const CheckoutStepFour = () => {
+  const route = useRoute();
+  const [bookingCompleted, setBookingCompleted] = useState(false);
+  const [bookingData, setBookingData] = useState(null);
+  const currentUser = useSelector(state => state?.AuthReducer?.user);
+  
+  // Get event data from route params
+  const eventData = route?.params?.eventData;
+
+  // Generate random TID
+  const generateRandomTID = () => {
+    return Math.floor(Math.random() * 1000000000000).toString();
+  };
+
+  // Auto-complete booking when screen loads
+  useEffect(() => {
+    const autoCompleteBooking = async () => {
+      if (!currentUser?.uid) {
+        Toast.show({
+          type: 'error',
+          text1: 'Error',
+          text2: 'User not authenticated. Please login again.',
+        });
+        return;
+      }
+
+      if (!eventData) {
+        Toast.show({
+          type: 'error',
+          text1: 'Error',
+          text2: 'Event data not found.',
+        });
+        return;
+      }
+
+      try {
+        const booking = {
+          ...eventData,
+          bookingDate: new Date().toISOString(),
+          bookingId: generateRandomTID(),
+          userId: currentUser.uid,
+          userEmail: currentUser.email,
+          status: 'confirmed',
+          paymentStatus: 'completed',
+          tid: generateRandomTID(),
+        };
+
+        // Save to user's booked events
+        const userBookedEventsRef = ref(db, `bookedEvents/${currentUser.uid}/events`);
+        const newBookingRef = push(userBookedEventsRef, booking);
+
+        console.log('Event booked successfully with ID:', newBookingRef.key);
+        setBookingData(booking);
+        setBookingCompleted(true);
+
+        // Show success toast with event details
+        Toast.show({
+          type: 'success',
+          text1: 'Booking Completed!',
+          text2: `${eventData.name || eventData.eventName} at ${eventData.location || eventData.venue} on ${eventData.date || eventData.startDate}`,
+          visibilityTime: 4000,
+        });
+
+      } catch (error) {
+        console.error('Error booking event:', error);
+        Toast.show({
+          type: 'error',
+          text1: 'Error',
+          text2: 'Failed to book event. Please try again.',
+        });
+      }
+    };
+
+    autoCompleteBooking();
+  }, [currentUser?.uid, eventData]);
+
+  const handleDownloadPDF = () => {
+    // Handle PDF download logic here
+    Toast.show({
+      type: 'info',
+      text1: 'Download',
+      text2: 'PDF download feature coming soon!',
+    });
+  };
+
   return (
     <SafeAreaView style={gStyle.safeAreaContainer}>
       {/* Custom Header with centered title */}
@@ -107,8 +195,8 @@ const CheckoutStepFour = () => {
             alignItems: 'center',
             marginTop: Metrix.VerticalSize(10),
           }}>
-          <DashedBox label={'Name of Event'} value={'Bridal Party'} />
-          <DashedBox label={'Venue'} value={'CB8'} />
+          <DashedBox label={'Name of Event'} value={eventData?.name || eventData?.eventName || 'Event Name'} />
+          <DashedBox label={'Venue'} value={eventData?.location || eventData?.venue || 'Venue'} />
         </View>
 
         <View
@@ -117,8 +205,8 @@ const CheckoutStepFour = () => {
             justifyContent: 'space-between',
             alignItems: 'center',
           }}>
-          <DashedBox label={'Date & Time'} value={'12 FEB, 2024'} />
-          <DashedBox label={'Event Type'} value={'Private'} />
+          <DashedBox label={'Date & Time'} value={eventData?.date || eventData?.startDate || 'Date'} />
+          <DashedBox label={'Event Type'} value={eventData?.eventType || eventData?.type || 'Event Type'} />
         </View>
 
         <Text
@@ -153,7 +241,7 @@ const CheckoutStepFour = () => {
               fontSize: Metrix.customFontSize(16),
               left: '310%',
             }}>
-            TID: 54946541651654984
+            TID: {bookingData?.tid || 'Generating...'}
           </Text>
           <Icons.Feather
             name={'copy'}
@@ -173,7 +261,7 @@ const CheckoutStepFour = () => {
         }}>
         <TouchableOpacity
           activeOpacity={0.9}
-          onPress={() => {}}
+          onPress={handleDownloadPDF}
           style={{
             borderRadius: 16,
             paddingVertical: Metrix.VerticalSize(16),
@@ -193,7 +281,7 @@ const CheckoutStepFour = () => {
               fontFamily: fonts.Bold,
               marginLeft: 8,
             }}>
-            Download in PDF
+            Download PDF
           </Text>
         </TouchableOpacity>
       </View>

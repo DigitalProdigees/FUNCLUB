@@ -60,18 +60,7 @@ const PrivacyPolicy = () => {
           width: '100%',
           paddingHorizontal: Metrix.HorizontalSize(20),
         }}>
-        <TouchableOpacity
-          activeOpacity={0.9}
-          style={{
-            backgroundColor: Colors.primary,
-            borderRadius: 16,
-            paddingVertical: Metrix.VerticalSize(16),
-            alignItems: 'center',
-          }}>
-          <Text style={{color: Colors.black, fontFamily: fonts.Bold}}>
-            Agree
-          </Text>
-        </TouchableOpacity>
+       
       </View>
     </SafeAreaView>
   );

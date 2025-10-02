@@ -39,6 +39,9 @@ import CheckoutStepFour from './App/CheckoutStepFour';
 import PrivacyPolicy from './App/PrivacyPolicy';
 import SettingsV2 from './App/SettingsV2';
 import ContestEntryForm from './App/ContestEntryForm';
+import MyContest from './App/MyContest';
+import BookedEvents from './App/BookedEvents';
+import ParticipatedContests from './App/ParticipatedContests';
 import CompleteYourProfile from './Auth/CompleteYourProfile';
 
 export {
@@ -83,5 +86,8 @@ export {
   PrivacyPolicy,
   SettingsV2,
   ContestEntryForm,
+  MyContest,
+  BookedEvents,
+  ParticipatedContests,
   CompleteYourProfile,
 };

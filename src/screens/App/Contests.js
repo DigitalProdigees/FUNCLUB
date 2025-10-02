@@ -6,12 +6,16 @@ import {
   TouchableOpacity,
   View,
   SafeAreaView,
+  ActivityIndicator,
 } from 'react-native';
-import React from 'react';
-import {Colors, Icons, Metrix, NavigationService} from '../../config';
+import React, {useState, useEffect} from 'react';
+import {Colors, Icons, Metrix, NavigationService, db} from '../../config';
 import gStyle from '../styles';
 import {fonts} from '../../config/Constants';
 import {DottedCard} from '../../components';
+import {ref, get, onValue, off} from 'firebase/database';
+import {useSelector} from 'react-redux';
+import {useFocusEffect} from '@react-navigation/native';
 
 const PreviousContestCard = () => {
   return (
@@ -57,12 +61,27 @@ const PreviousContestCard = () => {
   );
 };
 
-const ContestCard = () => {
+const ContestCard = ({contest}) => {
+  if (!contest) return null;
+
+  const handleCardPress = () => {
+    NavigationService.navigate('ContestEntryForm', {
+      contestData: contest
+    });
+  };
+
+  const handleViewDetails = () => {
+    NavigationService.navigate('EnterContest', {
+      contestData: contest,
+      viewMode: true
+    });
+  };
+
   return (
     <View style={{marginVertical: Metrix.VerticalSize(-10)}}>
       <DottedCard
         cardStyle={{borderColor: Colors.primary, marginBottom: Metrix.VerticalSize(35)}}
-        onPress={() => NavigationService.navigate('ContestEntryForm')}
+        onPress={handleCardPress}
         children={
           <View style={{}}>
             <View
@@ -72,17 +91,27 @@ const ContestCard = () => {
                 justifyContent: 'space-between',
                 alignItems: 'center',
               }}>
-              <View>
+              <View style={{flex: 1, marginRight: Metrix.HorizontalSize(10)}}>
                 <Text style={{color: Colors.white, fontFamily: fonts.Light}}>
-                  Beyonce Event
+                  {contest.contestName || 'Contest Name'}
                 </Text>
                 <Text style={{color: Colors.lighGray, fontFamily: fonts.Light}}>
-                  TID: 156516516516
+                  TID: {contest.tid || 'N/A'}
                 </Text>
+                {contest.description && (
+                  <Text style={{
+                    color: Colors.lighGray, 
+                    fontFamily: fonts.Light, 
+                    fontSize: Metrix.customFontSize(9),
+                    marginTop: 2,
+                  }}>
+                    {contest.description.length > 40 ? contest.description.substring(0, 40) + '...' : contest.description}
+                  </Text>
+                )}
               </View>
 
               <TouchableOpacity
-                onPress={() => NavigationService.navigate('ContestEntryForm')}>
+                onPress={handleViewDetails}>
                 <Text
                   style={{
                     color: Colors.primary,
@@ -102,6 +131,120 @@ const ContestCard = () => {
 };
 
 const Contests = () => {
+  const [currentContests, setCurrentContests] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const user = useSelector(state => state?.AuthReducer?.user);
+
+  // Fetch current contests from global AllContests node
+  const fetchCurrentContests = async () => {
+    if (!user?.uid) {
+      setLoading(false);
+      return;
+    }
+
+    try {
+      setLoading(true);
+      console.log('Fetching current contests...');
+      
+      // Query global contests
+      const allContestsRef = ref(db, 'AllContests');
+      
+      const snapshot = await get(allContestsRef);
+      const fetchedContests = [];
+      
+      if (snapshot.exists()) {
+        const data = snapshot.val();
+        console.log('All contests data:', data);
+        
+        // Convert object to array and filter out current user's contests
+        Object.keys(data).forEach((key) => {
+          const contest = {
+            id: key,
+            ...data[key]
+          };
+          
+          // Exclude current user's own contests
+          if (contest.originalUserId !== user.uid) {
+            fetchedContests.push(contest);
+          }
+        });
+        
+        // Sort by createdAt descending (newest first)
+        fetchedContests.sort((a, b) => {
+          const dateA = new Date(a.createdAt || 0);
+          const dateB = new Date(b.createdAt || 0);
+          return dateB - dateA;
+        });
+        
+        console.log('Available contests (excluding user\'s own):', fetchedContests.length);
+      } else {
+        console.log('No contests found');
+      }
+      
+      setCurrentContests(fetchedContests);
+    } catch (error) {
+      console.error('Error fetching current contests:', error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  // Set up real-time listener
+  useEffect(() => {
+    if (!user?.uid) {
+      setCurrentContests([]);
+      setLoading(false);
+      return;
+    }
+
+    const allContestsRef = ref(db, 'AllContests');
+    
+    const unsubscribe = onValue(allContestsRef, (snapshot) => {
+      const fetchedContests = [];
+      
+      if (snapshot.exists()) {
+        const data = snapshot.val();
+        
+        Object.keys(data).forEach((key) => {
+          const contest = {
+            id: key,
+            ...data[key]
+          };
+          
+          // Exclude current user's own contests
+          if (contest.originalUserId !== user.uid) {
+            fetchedContests.push(contest);
+          }
+        });
+        
+        // Sort by createdAt descending (newest first)
+        fetchedContests.sort((a, b) => {
+          const dateA = new Date(a.createdAt || 0);
+          const dateB = new Date(b.createdAt || 0);
+          return dateB - dateA;
+        });
+      }
+      
+      setCurrentContests(fetchedContests);
+      setLoading(false);
+    }, (error) => {
+      console.error('Real-time listener error:', error);
+      setCurrentContests([]);
+      setLoading(false);
+    });
+
+    return () => {
+      off(allContestsRef, 'value', unsubscribe);
+    };
+  }, [user?.uid]);
+
+  // Fetch contests when screen comes into focus
+  useFocusEffect(
+    React.useCallback(() => {
+      fetchCurrentContests();
+    }, [user?.uid])
+  );
+
   const renderHeader = () => (
     <View style={{marginVertical: Metrix.VerticalSize(20)}}>
       <Text
@@ -174,27 +317,47 @@ const Contests = () => {
         </View>
       </View>
 
-      <FlatList
-        contentContainerStyle={{
-          paddingHorizontal: Metrix.HorizontalSize(20),
-          paddingBottom: Metrix.VerticalSize(20),
-        }}
-        ListHeaderComponent={renderHeader}
-        data={[1, 2, 3, 4, 5]}
-        showsVerticalScrollIndicator={false}
-        renderItem={({item, index}) => <ContestCard data={item} />}
-        keyExtractor={item => item?.toString()}
-        ListEmptyComponent={
-          <Text
-            style={{
-              fontFamily: fonts.Bold,
-              color: Colors.white,
-              fontSize: Metrix.customFontSize(22),
-            }}>
-            No Data Found
-          </Text>
-        }
-      />
+      {loading ? (
+        <View style={styles.loadingContainer}>
+          <ActivityIndicator size="large" color={Colors.primary} />
+          <Text style={styles.loadingText}>Loading contests...</Text>
+        </View>
+      ) : (
+        <FlatList
+          contentContainerStyle={{
+            paddingHorizontal: Metrix.HorizontalSize(20),
+            paddingBottom: Metrix.VerticalSize(20),
+          }}
+          ListHeaderComponent={renderHeader}
+          data={currentContests}
+          showsVerticalScrollIndicator={false}
+          renderItem={({item, index}) => <ContestCard contest={item} />}
+          keyExtractor={item => item?.id?.toString()}
+          ListEmptyComponent={
+            <View style={{justifyContent: 'center', alignItems: 'center', marginTop: 50}}>
+              <Text
+                style={{
+                  fontFamily: fonts.Bold,
+                  color: Colors.white,
+                  fontSize: Metrix.customFontSize(22),
+                  textAlign: 'center',
+                }}>
+                No Contests Available
+              </Text>
+              <Text
+                style={{
+                  fontFamily: fonts.Light,
+                  color: Colors.lighGray,
+                  fontSize: Metrix.customFontSize(14),
+                  textAlign: 'center',
+                  marginTop: 10,
+                }}>
+                Check back later for new contests!
+              </Text>
+            </View>
+          }
+        />
+      )}
     </SafeAreaView>
   );
 };
@@ -206,5 +369,18 @@ const styles = StyleSheet.create({
     fontFamily: fonts.Medium,
     fontSize: Metrix.customFontSize(20),
     color: Colors.primary,
+  },
+  loadingContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingVertical: Metrix.VerticalSize(100),
+  },
+  loadingText: {
+    fontFamily: fonts.Medium,
+    fontSize: Metrix.customFontSize(16),
+    color: Colors.white,
+    marginTop: Metrix.VerticalSize(20),
+    textAlign: 'center',
   },
 });

@@ -5,13 +5,17 @@ import gStyle from '../styles';
 import {TextField} from '../../components';
 import {Colors, Metrix, NavigationService, Icons} from '../../config';
 import {fonts} from '../../config/Constants';
+import {useRoute} from '@react-navigation/native';
 
 const CheckoutStepThree = () => {
+  const route = useRoute();
   const [holderName, setHolderName] = useState('');
   const [cardNumber, setCardNumber] = useState('');
   const [expire, setExpire] = useState('');
   const [cvv, setCvv] = useState('');
   const [saveCard, setSaveCard] = useState(false);
+  
+  const eventData = route?.params?.eventData;
 
   return (
     <SafeAreaView style={gStyle.safeAreaContainer}>
@@ -184,7 +188,7 @@ const CheckoutStepThree = () => {
           </View>
           <TouchableOpacity
             activeOpacity={0.9}
-            onPress={() => NavigationService.navigate('CheckoutStepFour')}
+            onPress={() => NavigationService.navigate('CheckoutStepFour', {eventData})}
             style={{
               borderRadius: 16,
               paddingVertical: Metrix.VerticalSize(16),

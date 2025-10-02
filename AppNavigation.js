@@ -16,6 +16,9 @@ import {
   PrivacyPolicy,
   SettingsV2,
   ContestEntryForm,
+  MyContest,
+  BookedEvents,
+  ParticipatedContests,
   Contact,
   EditProfile,
   EnterContesUser,
@@ -121,6 +124,9 @@ const UserStack = () => {
       <Stack.Screen name="PrivacyPolicy" component={PrivacyPolicy} />
       <Stack.Screen name="SettingsV2" component={SettingsV2} />
       <Stack.Screen name="ContestEntryForm" component={ContestEntryForm} />
+      <Stack.Screen name="MyContest" component={MyContest} />
+      <Stack.Screen name="BookedEvents" component={BookedEvents} />
+      <Stack.Screen name="ParticipatedContests" component={ParticipatedContests} />
       <Stack.Screen name="Checkout" component={Checkout} />
     </Stack.Navigator>
   );

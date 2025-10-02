@@ -4,11 +4,16 @@ import gStyle from '../styles';
 import {Button, TextField} from '../../components';
 import {Colors, Icons, Metrix, NavigationService} from '../../config';
 import {fonts} from '../../config/Constants';
+import {useRoute} from '@react-navigation/native';
 
 const Checkout = () => {
+  const route = useRoute();
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
+  
+  // Get event data from route params
+  const eventData = route?.params?.eventData;
 
   return (
     <SafeAreaView style={gStyle.safeAreaContainer}>
@@ -120,7 +125,7 @@ const Checkout = () => {
         }}>
         <Button
           buttonText={'Next'}
-          onPress={() => NavigationService.navigate('CheckoutStepTwo')}
+          onPress={() => NavigationService.navigate('CheckoutStepTwo', {eventData})}
         />
       </View>
     </SafeAreaView>

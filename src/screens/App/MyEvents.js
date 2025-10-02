@@ -144,10 +144,9 @@ const MyEvents = () => {
       console.log('Fetching events for user:', user.uid);
       
       // Query events by userId
-      const eventsRef = ref(db, 'events');
-      const eventsQuery = query(eventsRef, orderByChild('userId'), equalTo(user.uid));
+      const eventsRef = ref(db, `Events/${user.uid}`);
       
-      const snapshot = await get(eventsQuery);
+      const snapshot = await get(eventsRef);
       const fetchedEvents = [];
       
       if (snapshot.exists()) {

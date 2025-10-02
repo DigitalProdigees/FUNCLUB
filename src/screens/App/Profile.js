@@ -2,12 +2,14 @@ import {
   Button,
   FlatList,
   Image,
+  ScrollView,
   StyleSheet,
   Text,
   TouchableOpacity,
   View,
   SafeAreaView,
 } from 'react-native';
+import {useSafeAreaInsets} from 'react-native-safe-area-context';
 import React from 'react';
 import {Colors, Icons, Metrix, NavigationService} from '../../config';
 import gStyle from '../styles';
@@ -34,17 +36,36 @@ const profileData = [
     name: 'My Events',
     onPress: () => NavigationService.navigate('MyEvents'),
   },
+  {
+    id: '4',
+    name: 'My Contest',
+    onPress: () => NavigationService.navigate('MyContest'),
+  },
+  {
+    id: '5',
+    name: 'My Booked Events',
+    onPress: () => NavigationService.navigate('BookedEvents'),
+  },
+  {
+    id: '6',
+    name: 'Participated Contest',
+    onPress: () => NavigationService.navigate('ParticipatedContests'),
+  },
 ];
 const Profile = () => {
+  const insets = useSafeAreaInsets();
+  
   return (
     <SafeAreaView style={gStyle.safeAreaContainer}>
-      <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
+      {/* Fixed Header */}
+      <View style={[styles.headerContainer, {paddingTop: insets.top +0}]}>
         <View
           style={{
             flexDirection: 'row',
             justifyContent: 'space-between',
             alignItems: 'center',
-            marginTop: 20
+            paddingHorizontal: Metrix.HorizontalSize(20),
+            paddingTop: 20,
           }}>
           <TouchableOpacity onPress={() => NavigationService.openDrawer()}>
             <Icons.FontAwesome
@@ -64,12 +85,14 @@ const Profile = () => {
             />
           </TouchableOpacity>
         </View>
+      </View>
 
-        <View
-          style={{
-            marginVertical: Metrix.VerticalSize(20),
-            paddingBottom: Metrix.VerticalSize(130),
-          }}>
+      {/* Scrollable Content */}
+      <ScrollView
+        style={[styles.scrollContainer, {marginTop: insets.top + 20}]}
+        showsVerticalScrollIndicator={false}
+        contentContainerStyle={{paddingBottom: Metrix.VerticalSize(130)}}>
+        <View style={{paddingHorizontal: Metrix.HorizontalSize(20)}}>
           <View
             style={{
               marginVertical: Metrix.VerticalSize(20),
@@ -200,17 +223,7 @@ const Profile = () => {
             </View>
           </View>
         </View>
-      </View>
-
-      <TouchableOpacity
-        onPress={() => NavigationService.navigate('AddNewPost')}
-        style={styles.floatingButton}>
-        <Icons.Entypo
-          name={'plus'}
-          size={Metrix.customFontSize(32)}
-          color={Colors.black}
-        />
-      </TouchableOpacity>
+      </ScrollView>
     </SafeAreaView>
   );
 };
@@ -222,5 +235,16 @@ const styles = StyleSheet.create({
     fontFamily: fonts.Medium,
     fontSize: Metrix.customFontSize(20),
     color: Colors.primary,
+  },
+  headerContainer: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    zIndex: 1000,
+  },
+  scrollContainer: {
+    flex: 1,
+    marginTop: 80, // Adjust this value based on header height
   },
 });

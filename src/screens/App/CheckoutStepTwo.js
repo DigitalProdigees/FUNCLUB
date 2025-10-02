@@ -13,6 +13,7 @@ import React from 'react';
 import gStyle from '../styles';
 import {Colors, Icons, Images, Metrix, NavigationService} from '../../config';
 import {fonts} from '../../config/Constants';
+import {useRoute} from '@react-navigation/native';
 
 const ProgressBar = ({step = 2, total = 4, label = 'Complete Payment'}) => {
   const width = (step / total) * 100 + '%';
@@ -150,6 +151,9 @@ const ActionRow = ({title, filled = false, onPress}) => {
 };
 
 const CheckoutStepTwo = () => {
+  const route = useRoute();
+  const eventData = route?.params?.eventData;
+  
   return (
     <SafeAreaView style={gStyle.safeAreaContainer}>
       {/* Custom Header with centered title */}
@@ -227,7 +231,7 @@ const CheckoutStepTwo = () => {
         }}>
         <TouchableOpacity
           activeOpacity={0.9}
-          onPress={() => NavigationService.navigate('CheckoutStepThree')}
+          onPress={() => NavigationService.navigate('CheckoutStepThree', {eventData})}
           style={{
             borderRadius: 16,
             paddingVertical: Metrix.VerticalSize(16),

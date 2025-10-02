@@ -240,7 +240,16 @@ const EventPreview = () => {
         }}>
         <TouchableOpacity
           activeOpacity={0.9}
-          onPress={() => NavigationService.navigate('Checkout')}
+          onPress={() => NavigationService.navigate('Checkout', {eventData: eventData || {
+            name: eventName,
+            description,
+            location: venue,
+            date,
+            time,
+            eventType,
+            price: ticketPrice,
+            imageUrl
+          }})}
           style={{
             borderRadius: 16,
             paddingHorizontal: Metrix.HorizontalSize(8),
